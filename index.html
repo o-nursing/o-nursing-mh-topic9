@@ -1993,7 +1993,20 @@ let queue = [], idx = 0, score = 0, answered = 0, results = [];
 let levelStats = {easy:{t:0,c:0}, med:{t:0,c:0}, hard:{t:0,c:0}};
 let locked = false;
 
-function loadProg(){ try{ return JSON.parse(localStorage.getItem(KEY)) || {}; }catch(e){ return {}; } }
+const SCORED_IDS = new Set(QUESTIONS.filter(q=>q.type!=="written" && !q.pending).map(q=>q.id));
+const SCORED_TOTAL = SCORED_IDS.size;
+function loadProg(){
+  let p = {};
+  try{ p = JSON.parse(localStorage.getItem(KEY)) || {}; }catch(e){ p = {}; }
+  const done = {}, correct = {};
+  Object.keys(p.done || {}).forEach(id=>{ if(SCORED_IDS.has(id)) done[id] = true; });
+  Object.keys(p.correct || {}).forEach(id=>{ if(SCORED_IDS.has(id) && done[id]) correct[id] = true; });
+  const hadLegacy = Object.keys(p.done || {}).some(id=>!SCORED_IDS.has(id));
+  p.done = done; p.correct = correct;
+  if(hadLegacy && !Object.keys(done).length) delete p.best;
+  if(hadLegacy){ try{ localStorage.setItem(KEY, JSON.stringify(p)); }catch(e){} }
+  return p;
+}
 function saveProg(p){ try{ localStorage.setItem(KEY, JSON.stringify(p)); }catch(e){} }
 
 /* ================= HOME ================= */
@@ -2002,7 +2015,7 @@ function sectionStats(si){
   if(sec.kind === "scored"){
     const p = loadProg();
     const done = p.done || {}, correct = p.correct || {};
-    const ids = QUESTIONS.filter(q=>q.type===sec.type).map(q=>q.id);
+    const ids = QUESTIONS.filter(q=>q.type===sec.type && !q.pending).map(q=>q.id);
     const a = ids.filter(id=>done[id]).length;
     const c = ids.filter(id=>correct[id]).length;
     return {total: ids.length, known: a, correct: c};
@@ -2058,7 +2071,7 @@ function updateSelBar(){
   $('btn-start').disabled = selected.size === 0;
 }
 function updateHomeStats(){
-  $('stat-total').textContent = QUESTIONS.filter(q=>q.type!=="written").length;
+  $('stat-total').textContent = QUESTIONS.filter(q=>q.type!=="written" && !q.pending).length;
   $('stat-topics').textContent = allFcCards.length;
   $('stat-known').textContent = Math.round(fcKnown.size/allFcCards.length*100) + '%';
   renderMissedBin();
@@ -2093,8 +2106,8 @@ function refreshHome(){
   const done = p.done || {}, correct = p.correct || {};
   const n = Object.keys(done).length;
   const c = Object.keys(correct).length;
-  $('home-stats').textContent = n ? ("تقدّمك: أجبت على " + n + " سؤال من 36 — إجابات صحيحة: " + c + (p.best!=null ? (" • أفضل نتيجة: " + p.best + "%") : "")) : "ابدأ من السهل وتدرّج — كل سؤال معه تلميح وشرح.";
-  $('btn-resume').classList.toggle('hidden', !n || n>=36);
+  $('home-stats').textContent = n ? ("تقدّمك: أجبت على " + n + " سؤال من " + SCORED_TOTAL + " — إجابات صحيحة: " + c + (p.best!=null ? (" • أفضل نتيجة: " + p.best + "%") : "")) : "ابدأ من السهل وتدرّج — كل سؤال معه تلميح وشرح.";
+  $('btn-resume').classList.toggle('hidden', !n || n>=SCORED_TOTAL);
 }
 document.querySelectorAll("#levels .lvl").forEach(b=>{
   b.addEventListener("click", ()=>{
@@ -2319,11 +2332,11 @@ function buildQueue(resume){
   /* The timed attempt always runs the FULL 30 scored questions (timer rule);
      the level filter only narrows practice, and the snippet forces 'all'
      for a timed start anyway (v2 parity). */
-  let pool = QUESTIONS.filter(q => q.type!=="written" && (selectedLvl==="all" || q.level===selectedLvl));
+  let pool = QUESTIONS.filter(q => q.type!=="written" && !q.pending && (selectedLvl==="all" || q.level===selectedLvl));
   if(resume){
     const p = loadProg(); const done = p.done || {};
     pool = pool.filter(q => !done[q.id]);
-    if(!pool.length){ pool = QUESTIONS.filter(q => q.type!=="written" && (selectedLvl==="all" || q.level===selectedLvl)); }
+    if(!pool.length){ pool = QUESTIONS.filter(q => q.type!=="written" && !q.pending && (selectedLvl==="all" || q.level===selectedLvl)); }
   }
   return pool.slice();
 }
@@ -2360,7 +2373,7 @@ function renderQ(){
     const pinned = order.filter(i=>/all (of )?the above|both a and b/i.test(q.options[i]));
     const free = order.filter(i=>!pinned.includes(i)); shuffle(free);
     free.concat(pinned).forEach(i=>{
-      const b = document.createElement("button"); b.className = "opt"; b.textContent = q.options[i];
+      const b = document.createElement("button"); b.className = "opt"; b.textContent = q.options[i]; b.dataset.oi = i;
       b.addEventListener("click", ()=>answerMcq(i, b)); box.appendChild(b);
     });
     body.appendChild(box);
@@ -2400,10 +2413,10 @@ function showNav(){
 function answerMcq(i, btn){
   if(locked) return; locked = true;
   const q = cur(); const ok = (i === q.correct);
-  document.querySelectorAll("#q-body .opt").forEach((el, j)=>{
+  document.querySelectorAll("#q-body .opt").forEach((el)=>{
     el.disabled = true;
-    if(j === q.correct) el.classList.add("correct");
-    if(j === i && !ok) el.classList.add("wrong");
+    if(parseInt(el.dataset.oi,10) === q.correct) el.classList.add("correct");
+    if(el === btn && !ok) el.classList.add("wrong");
   });
   const ex = $("q-explain");
   ex.innerHTML = (ok ? "<b>✓ إجابة صحيحة.</b> " : "<b>✗ إجابة خاطئة.</b> الصح: <b>" + q.options[q.correct] + "</b><br>") + q.explain;
