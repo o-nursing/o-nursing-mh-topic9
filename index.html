@@ -4,196 +4,1987 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow, noarchive">
-<title>O.Nursing — بنك أسئلة الموضوع التاسع: مقدمة عن النواقل العصبية في المخ</title>
+<title>Psychiatric Mental Health Nursing — Topic 9 | O.Nursing</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=JetBrains+Mono:wght@500;600&family=Great+Vibes&display=swap" rel="stylesheet">
 <style>
+/* ---- v3 design system: the research-flashcards template's exact layout,
+   re-skinned in the memo's Navy Medical LIGHT palette ---- */
 :root{
-  --burg:#7C2D3E; --burg-d:#5C1F2D; --gold:#C9A227; --gold-l:#F5ECD7;
-  --cream:#FBF7F0; --warm:#F9EFEA; --ink:#2b2b2b; --mut:#8a7a72;
-  --green:#2e7d4f; --green-bg:#e6f4ec; --red:#b3261e; --red-bg:#fdecea;
+  --bg-0:#FBF3E7; --bg-1:#FDF9F1;
+  --glass:#ffffff; --glass-brd:#E4CFB8; --glass-brd-hover:#B8912F;
+  --txt-hi:#33272A; --txt-mid:#7A6560; --txt-lo:#A8918A;
+  --navy:#7C2D3E; --navy-d:#5E1F2E; --navy-dim:rgba(124,45,62,0.08); --navy-glow:rgba(184,145,47,0.35);
+  --sky:#B8912F; --sky-dim:rgba(184,145,47,0.12);
+  --green:#2E7D4F; --green-dim:#E6F4EC;
+  --red:#B3261E; --red-dim:#FDECEA;
+  --amber:#8A6D00; --amber-dim:#FDF3D7;
+  --radius:18px; --radius-sm:12px;
+  /* timer-snippet injected styles read these vars (navy values on purpose) */
+  --gold:#B8912F; --gold-l:#FBF3E7; --burg:#7C2D3E;
 }
 *{box-sizing:border-box; margin:0; padding:0;}
-body{font-family:'Tajawal',sans-serif; background:var(--cream); color:var(--ink); min-height:100vh;}
-.wrap{max-width:760px; margin:0 auto; padding:0 18px 40px; width:100%;}
-/* header */
-header{padding:20px 0 8px; text-align:center;}
-.brand{font-family:'Great Vibes',cursive; font-size:34px; color:var(--burg); line-height:1;}
-.brand .dot{color:#FF8A5F;}
-.brand .star{color:var(--gold); font-size:20px; vertical-align:middle;}
-.sub{font-size:13px; color:var(--mut); margin-top:4px;}
-.rule{height:2px; background:linear-gradient(90deg,transparent,var(--gold),transparent); margin:12px auto 0; max-width:420px;}
-/* cards */
-.card{background:#fff; border:1px solid #ead9c9; border-radius:16px; padding:20px; margin-top:16px; box-shadow:0 2px 10px rgba(124,45,62,.06);}
-h1{font-size:21px; color:var(--burg); line-height:1.5;}
-h1 .en{font-size:15px; color:var(--mut); display:block; font-weight:500;}
-.meta{display:flex; gap:8px; flex-wrap:wrap; margin-top:12px;}
-.pill{background:var(--gold-l); color:var(--burg-d); border:1px solid var(--gold); border-radius:20px; padding:4px 12px; font-size:13px; font-weight:700;}
-.pill.soft{background:var(--warm); border-color:#e5c9c0;}
-/* level filter */
-.levels{display:flex; gap:8px; flex-wrap:wrap; margin-top:14px;}
-.lvl{border:1.5px solid var(--gold); background:#fff; color:var(--burg); border-radius:20px; padding:7px 16px; font-size:14px; font-weight:700; cursor:pointer; font-family:inherit;}
-.lvl.on{background:var(--burg); color:#fff; border-color:var(--burg);}
-.btn{display:block; width:100%; background:var(--burg); color:#fff; border:none; border-radius:12px; padding:14px; font-size:17px; font-weight:800; cursor:pointer; font-family:inherit; margin-top:16px;}
-.btn:hover{background:var(--burg-d);}
-.btn.ghost{background:#fff; color:var(--burg); border:1.5px solid var(--burg); margin-top:10px;}
-.btn:disabled{opacity:.5; cursor:default;}
-.small{font-size:13px; color:var(--mut); text-align:center; margin-top:10px; line-height:1.7;}
-/* quiz */
-.prog{height:8px; background:#eee; border-radius:8px; overflow:hidden; margin-top:16px;}
-.prog i{display:block; height:100%; background:linear-gradient(90deg,var(--gold),var(--burg)); width:0%; transition:width .3s;}
-.qtop{display:flex; justify-content:space-between; align-items:center; margin-top:14px; font-size:13px; color:var(--mut); font-weight:700;}
-.badge{font-size:12px; font-weight:800; border-radius:12px; padding:3px 10px;}
-.badge.easy{background:#e6f4ec; color:var(--green);}
-.badge.med{background:#fdf3d7; color:#8a6d00;}
-.badge.hard{background:#fdecea; color:var(--red);}
-.q{font-size:18px; font-weight:700; line-height:1.8; margin-top:12px; direction:ltr; text-align:left;}
-.q .ar-note{font-size:14px; color:var(--mut); font-weight:500; direction:rtl; text-align:right; display:block; margin-top:4px;}
+html,body{height:100%;}
+body{
+  font-family:'Tajawal',sans-serif;
+  background:
+    radial-gradient(ellipse 900px 500px at 15% -10%, rgba(184,145,47,0.20), transparent 60%),
+    radial-gradient(ellipse 900px 600px at 105% 10%, rgba(124,45,62,0.10), transparent 55%),
+    radial-gradient(ellipse 1200px 800px at 50% 120%, rgba(184,145,47,0.12), transparent 60%),
+    var(--bg-0);
+  color:var(--txt-hi);
+  min-height:100vh;
+  overflow-x:hidden;
+  padding-top:38px;
+}
+.mono{font-family:'JetBrains Mono',monospace;}
+.bg-pulse{position:fixed; inset:0; z-index:0; pointer-events:none; opacity:0.85;
+  display:flex; align-items:center; justify-content:center;}
+.bg-pulse svg{width:100%; height:100%;}
+.giant-target{transform-box:fill-box; transform-origin:center; animation:targetBreathe 7s ease-in-out infinite;}
+@keyframes targetBreathe{0%,100%{transform:scale(1);}50%{transform:scale(1.06);}}
+.target-spin{transform-box:fill-box; transform-origin:center; animation:targetSpin 22s linear infinite;}
+@keyframes targetSpin{to{transform:rotate(360deg);}}
+
+.app{position:relative; z-index:1; min-height:100vh; display:flex; flex-direction:column;}
+.wrap{max-width:760px; margin:0 auto; padding:0 20px; width:100%;}
+#tq-host{padding:0 20px;}
+#tq-host:not(:empty){padding-top:48px;}
+.topbar{padding:22px 0 14px; display:flex; align-items:center; justify-content:space-between;}
+.brand{display:flex; align-items:center; gap:10px;}
+.brand-mark{width:34px; height:34px; border-radius:10px; font-size:17px;
+  background:linear-gradient(135deg, var(--navy), var(--sky));
+  display:flex; align-items:center; justify-content:center;
+  box-shadow:0 0 24px var(--navy-glow); flex-shrink:0;}
+.brand-text{display:flex; flex-direction:column; line-height:1.15;}
+.brand-text b{font-size:15px; font-weight:800; letter-spacing:.2px;}
+.brand-text span{font-size:11px; color:var(--txt-lo); font-family:'JetBrains Mono',monospace; letter-spacing:.3px;}
+.pill-btn{background:var(--glass); border:1px solid var(--glass-brd); color:var(--txt-mid);
+  padding:8px 16px; border-radius:999px; font-family:'Tajawal',sans-serif; font-size:13px; font-weight:500;
+  cursor:pointer; transition:.18s;}
+.pill-btn:hover{border-color:var(--glass-brd-hover); color:var(--txt-hi); background:rgba(124,45,62,0.04);}
+.pill-btn:active{transform:scale(0.96);}
+.pill-btn:disabled{opacity:0.35; cursor:not-allowed;}
+.screen{display:none; flex:1; flex-direction:column;}
+.screen.active{display:flex;}
+
+.hero{padding:18px 0 8px;}
+.hero h1{font-size:26px; font-weight:800; line-height:1.35; margin-bottom:6px;}
+.hero h1 .accent{background:linear-gradient(90deg, var(--navy), var(--sky));
+  -webkit-background-clip:text; background-clip:text; color:transparent;}
+.hero p{color:var(--txt-mid); font-size:14px;}
+.stats-row{display:flex; gap:10px; margin:18px 0 22px;}
+.stat-chip{flex:1; background:var(--glass); border:1px solid var(--glass-brd); border-radius:var(--radius-sm);
+  padding:12px 14px;}
+.stat-chip .n{font-family:'JetBrains Mono',monospace; font-size:20px; font-weight:600;}
+.stat-chip .l{font-size:11.5px; color:var(--txt-lo); margin-top:2px;}
+.stat-chip.navy .n{color:var(--navy);}
+.stat-chip.sky .n{color:var(--sky);}
+.stat-chip.green .n{color:var(--green);}
+.section-label{display:flex; align-items:center; justify-content:space-between; margin:4px 0 12px;
+  font-size:13px; color:var(--txt-lo); font-weight:500;}
+.section-label .sel-all{color:var(--sky); cursor:pointer; font-size:12.5px; font-weight:600;
+  background:none; border:none; font-family:'Tajawal',sans-serif;}
+.topic-list{display:grid; grid-template-columns:1fr 1fr; gap:10px; padding-bottom:16px;}
+.topic-card{position:relative; background:var(--glass); border:1px solid var(--glass-brd);
+  border-radius:var(--radius-sm); padding:13px 14px; cursor:pointer; transition:.16s;
+  display:flex; flex-direction:column; gap:10px;}
+.topic-card:hover{border-color:var(--glass-brd-hover); background:rgba(124,45,62,0.03);}
+.topic-card.checked{border-color:var(--navy);
+  background:linear-gradient(90deg, rgba(124,45,62,0.07), rgba(184,145,47,0.05));}
+.topic-card-top{display:flex; align-items:center; justify-content:space-between;}
+.topic-check{width:20px; height:20px; border-radius:6px; border:2px solid var(--glass-brd-hover);
+  flex-shrink:0; display:flex; align-items:center; justify-content:center; transition:.16s;}
+.topic-card.checked .topic-check{background:linear-gradient(135deg, var(--navy), var(--sky)); border-color:transparent;}
+.topic-check svg{width:12px; height:12px; opacity:0; transition:.16s;}
+.topic-card.checked .topic-check svg{opacity:1;}
+.topic-info{min-width:0;}
+.topic-info .t-name{font-size:13px; font-weight:600; margin-bottom:3px; line-height:1.3;
+  display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
+  min-height:calc(1.3em * 2);}
+.topic-info .t-meta{font-size:10.5px; color:var(--txt-lo); font-family:'JetBrains Mono',monospace;}
+.topic-progress-ring{width:30px; height:30px; flex-shrink:0; position:relative;}
+.topic-progress-ring svg{transform:rotate(-90deg); width:100%; height:100%;}
+.topic-progress-ring .bg-ring{fill:none; stroke:rgba(124,45,62,0.10); stroke-width:3;}
+.topic-progress-ring .fg-ring{fill:none; stroke:var(--green); stroke-width:3; stroke-linecap:round; transition:stroke-dashoffset .3s;}
+.topic-progress-ring .pct{position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
+  font-size:9px; font-family:'JetBrains Mono',monospace; color:var(--txt-mid);}
+.floating-bar{position:fixed; bottom:0; left:0; right:0; z-index:5;
+  padding:14px 20px calc(16px + env(safe-area-inset-bottom));
+  background:linear-gradient(180deg, transparent, rgba(234,242,248,0.88) 25%, var(--bg-0) 60%);}
+.sel-count{font-family:'JetBrains Mono',monospace; font-size:12.5px; color:var(--txt-mid); white-space:nowrap;}
+.btn-primary{flex:1; background:linear-gradient(90deg, var(--navy), var(--sky)); color:#fff; border:none;
+  padding:15px 20px; border-radius:999px; font-family:'Tajawal',sans-serif; font-size:15px; font-weight:700;
+  cursor:pointer; transition:.16s; box-shadow:0 8px 30px -8px var(--navy-glow);
+  display:flex; align-items:center; justify-content:center; gap:8px;}
+.btn-primary:active{transform:scale(0.98);}
+.btn-primary:disabled{opacity:0.35; cursor:not-allowed; box-shadow:none;}
+.btn-primary svg{width:16px; height:16px;}
+
+/* ---- SETTINGS ---- */
+.settings-card{background:var(--glass); border:1px solid var(--glass-brd); border-radius:var(--radius);
+  padding:22px; margin-bottom:16px;}
+.settings-card h3{font-size:14px; font-weight:700; margin-bottom:14px; color:var(--txt-hi);
+  display:flex; align-items:center; gap:8px;}
+.settings-card h3 .num{width:20px; height:20px; border-radius:6px; background:var(--glass-brd);
+  display:flex; align-items:center; justify-content:center; font-size:11px;
+  font-family:'JetBrains Mono',monospace; color:var(--txt-mid);}
+.opt-grid{display:grid; grid-template-columns:1fr 1fr; gap:8px;}
+.opt-btn{background:rgba(124,45,62,0.03); border:1px solid var(--glass-brd); border-radius:11px;
+  padding:12px 10px; text-align:center; font-size:13px; font-weight:600; color:var(--txt-mid);
+  cursor:pointer; transition:.15s; font-family:'Tajawal',sans-serif;}
+.opt-btn:hover{border-color:var(--glass-brd-hover);}
+.opt-btn.active{background:linear-gradient(135deg, rgba(124,45,62,0.12), rgba(184,145,47,0.10));
+  border-color:var(--navy); color:var(--txt-hi);}
+.queue-note{font-size:12px; color:var(--txt-lo); margin-top:12px; font-family:'JetBrains Mono',monospace;}
+.progress-summary{display:flex; align-items:center; gap:14px; margin-bottom:6px;}
+.ring-big{width:56px; height:56px; position:relative; flex-shrink:0;}
+.ring-big svg{transform:rotate(-90deg); width:100%; height:100%;}
+.ring-big .bg-ring{fill:none; stroke:rgba(124,45,62,0.10); stroke-width:5;}
+.ring-big .fg-ring{fill:none; stroke:url(#ringGrad); stroke-width:5; stroke-linecap:round; transition:stroke-dashoffset .4s;}
+.ring-big .pct{position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
+  font-family:'JetBrains Mono',monospace; font-weight:600; font-size:13px;}
+.progress-text b{font-size:15px; display:block;}
+.progress-text span{font-size:12.5px; color:var(--txt-lo);}
+.clear-progress{margin-right:auto; background:none; border:none; color:var(--txt-lo); font-size:12px;
+  cursor:pointer; display:flex; align-items:center; gap:5px; font-family:'Tajawal',sans-serif;}
+.clear-progress:hover{color:var(--red);}
+
+/* ---- STUDY ---- */
+.study-header{padding:16px 0 10px; display:flex; align-items:center; gap:12px;}
+.exit-btn{width:38px; height:38px; border-radius:11px; background:var(--glass); border:1px solid var(--glass-brd);
+  display:flex; align-items:center; justify-content:center; cursor:pointer; flex-shrink:0; transition:.15s;}
+.exit-btn:hover{border-color:var(--red);}
+.exit-btn svg{width:16px; height:16px; stroke:var(--txt-mid);}
+.exit-btn:hover svg{stroke:var(--red);}
+.qbar-track{flex:1; height:7px; border-radius:99px; background:rgba(124,45,62,0.10); overflow:hidden; position:relative;}
+.qbar-fill{height:100%; border-radius:99px; background:linear-gradient(90deg, var(--navy), var(--sky)); transition:width .3s;}
+.qcounter{font-family:'JetBrains Mono',monospace; font-size:12.5px; color:var(--txt-mid); white-space:nowrap; flex-shrink:0; direction:ltr;}
+.card-meta{display:flex; align-items:center; gap:8px; margin:6px 0 12px; flex-wrap:wrap;}
+.card-sec{font-size:11.5px; color:var(--txt-lo); font-family:'JetBrains Mono',monospace;}
+.ext-star{display:inline-flex; align-items:center; gap:4px; background:var(--amber-dim); color:var(--amber);
+  font-size:10.5px; font-weight:700; padding:3px 10px; border-radius:999px;}
+.known-badge{display:inline-flex; align-items:center; gap:4px; background:var(--green-dim); color:var(--green);
+  font-size:10.5px; font-weight:700; padding:3px 10px; border-radius:999px;}
+.review-badge{display:inline-flex; align-items:center; gap:4px; background:var(--sky-dim); color:var(--sky);
+  font-size:10.5px; font-weight:700; padding:3px 10px; border-radius:999px;}
+
+.flashcard{perspective:1400px; cursor:pointer; flex:1; min-height:380px; max-height:58vh;}
+.fc-inner{position:relative; width:100%; height:100%; min-height:380px; max-height:58vh;
+  transform-style:preserve-3d; transition:transform .55s cubic-bezier(.2,.7,.3,1.15);}
+.flashcard.flipped .fc-inner{transform:rotateY(180deg);}
+.fc-face{position:absolute; inset:0; backface-visibility:hidden; -webkit-backface-visibility:hidden;
+  background:var(--glass); border:1px solid var(--glass-brd); border-radius:var(--radius);
+  padding:26px 24px; overflow-y:auto; display:flex; flex-direction:column;}
+.fc-front{align-items:center; justify-content:center; text-align:center;}
+.fc-front .qnum{font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--navy); margin-bottom:12px; font-weight:600;}
+.fc-front .qtitle{font-size:19px; font-weight:700; line-height:1.7; direction:ltr;}
+.fc-front .tap-hint{margin-top:22px; font-size:12px; color:var(--txt-lo); display:flex; align-items:center; gap:6px; justify-content:center;}
+.fc-front .fc-src{margin-top:14px;}
+.fc-back{transform:rotateY(180deg); direction:ltr; text-align:left;}
+.fc-back .tap-hint{margin-top:16px; font-size:12px; color:var(--txt-lo); text-align:center;}
+.ans-sub{font-size:13.5px; font-weight:800; color:var(--navy); margin:14px 0 6px;}
+.ans-sub:first-child{margin-top:0;}
+.fc-back p{font-size:14px; line-height:1.65; color:var(--txt-mid); margin:6px 0;}
+.fc-back ol{margin:6px 0 6px 4px; padding-left:20px;}
+.fc-back ol li{font-size:14px; line-height:1.6; color:var(--txt-hi); margin-bottom:6px; padding-left:4px;}
+.fc-back ol li::marker{color:var(--navy); font-weight:700; font-family:'JetBrains Mono',monospace;}
+.am-opts{margin-top:10px; padding-inline-start:22px; direction:ltr; text-align:left; line-height:1.8; font-size:15px;}
+.am-opts li{margin-top:2px;}
+.mark-row{display:flex; gap:10px; padding:16px 0 calc(8px + env(safe-area-inset-bottom));}
+.mark-btn{flex:1; padding:15px; border-radius:14px; border:1.5px solid var(--glass-brd); background:var(--glass);
+  color:var(--txt-hi); font-family:'Tajawal',sans-serif; font-size:14.5px; font-weight:700; cursor:pointer;
+  display:flex; align-items:center; justify-content:center; gap:8px; transition:.15s;}
+.mark-btn:active{transform:scale(0.97);}
+.mark-btn.know{border-color:var(--green); background:var(--green-dim);}
+.mark-btn.know:hover{background:rgba(46,125,79,0.14);}
+.mark-btn.dunno{border-color:var(--red); background:var(--red-dim);}
+.mark-btn.dunno:hover{background:rgba(179,38,30,0.12);}
+.study-nav{display:flex; gap:10px; padding-bottom:calc(16px + env(safe-area-inset-bottom));}
+.nav-btn{flex:1; padding:13px; border-radius:14px; border:1px solid var(--glass-brd); background:var(--glass);
+  color:var(--txt-hi); font-family:'Tajawal',sans-serif; font-size:14px; font-weight:700; cursor:pointer;
+  display:flex; align-items:center; justify-content:center; gap:6px; transition:.15s;}
+.nav-btn:hover{border-color:var(--glass-brd-hover);}
+.nav-btn:disabled{opacity:0.3; cursor:not-allowed;}
+.nav-btn svg{width:15px; height:15px;}
+
+/* ---- QUIZ (scored) — same flip-card design as the study screen ---- */
+.fc-front.quiz-front{align-items:stretch; justify-content:flex-start; text-align:left;}
+.fc-front.quiz-front .qnum{text-align:center;}
+.fc-front.quiz-front .tap-hint{justify-content:center;}
+.fc-back.quiz-back{direction:rtl; text-align:right;}
+.q{font-size:18px; font-weight:700; line-height:1.8; direction:ltr; text-align:left;}
+.q .ar-note{font-size:14px; color:var(--txt-mid); font-weight:500; direction:rtl; text-align:right; display:block; margin-top:4px;}
+.qsrc{margin-top:10px; direction:ltr; text-align:left;}
 .opts{margin-top:14px; display:flex; flex-direction:column; gap:10px;}
-.opt{border:1.5px solid #e5d5c8; background:#fff; border-radius:12px; padding:12px 14px; font-size:16px; cursor:pointer; text-align:left; direction:ltr; font-family:inherit; line-height:1.5;}
-.opt:hover{border-color:var(--gold);}
-.opt.correct{border-color:var(--green); background:var(--green-bg);}
-.opt.wrong{border-color:var(--red); background:var(--red-bg);}
+.opt{border:1.5px solid #E4CFB8; background:#fff; border-radius:12px; padding:12px 14px; font-size:16px; cursor:pointer; text-align:left; direction:ltr; font-family:inherit; line-height:1.5;}
+.opt:hover{border-color:var(--sky);}
+.opt.correct{border-color:var(--green); background:var(--green-dim);}
+.opt.wrong{border-color:var(--red); background:var(--red-dim);}
 .opt:disabled{cursor:default;}
 .tf{display:flex; gap:10px; margin-top:14px;}
 .tf .opt{flex:1; text-align:center; font-weight:800; font-size:17px;}
-.hintbtn{background:var(--gold-l); color:var(--burg-d); border:1px solid var(--gold); border-radius:10px; padding:8px 14px; font-size:14px; font-weight:700; cursor:pointer; font-family:inherit; margin-top:14px;}
-.hint{display:none; background:#fffbe6; border:1px dashed var(--gold); border-radius:10px; padding:10px 14px; margin-top:10px; font-size:14px; line-height:1.8;}
+.hintbtn{background:var(--pale,#FBF3E7); color:var(--navy-d); border:1px solid var(--sky); border-radius:10px; padding:8px 14px; font-size:14px; font-weight:700; cursor:pointer; font-family:inherit; margin-top:14px;}
+.hint{display:none; background:#FFFBE6; border:1px dashed var(--sky); border-radius:10px; padding:10px 14px; margin-top:10px; font-size:14px; line-height:1.8; direction:rtl; text-align:right;}
 .hint.show{display:block;}
 .explain{display:none; border-radius:10px; padding:12px 14px; margin-top:12px; font-size:14.5px; line-height:1.9;}
 .explain.show{display:block;}
-.explain.ok{background:var(--green-bg); border:1px solid var(--green);}
-.explain.no{background:var(--red-bg); border:1px solid var(--red);}
-.explain b{color:var(--burg);}
-.model{display:none; background:var(--warm); border:1px solid #e5c9c0; border-radius:10px; padding:12px 14px; margin-top:12px; font-size:14.5px; line-height:1.9; white-space:pre-line;}
+.explain.ok{background:var(--green-dim); border:1px solid var(--green);}
+.explain.no{background:var(--red-dim); border:1px solid var(--red);}
+.explain b{color:var(--navy);}
+.model{display:none; background:var(--bg-1); border:1px solid #B9CBDD; border-radius:10px; padding:12px 14px; margin-top:12px; font-size:14.5px; line-height:1.9; white-space:pre-line;}
 .model.show{display:block;}
-textarea{width:100%; min-height:90px; border:1.5px solid #e5d5c8; border-radius:12px; padding:12px; font-family:inherit; font-size:15px; margin-top:14px; direction:ltr;}
-/* results */
-.score-ring{width:150px; height:150px; margin:10px auto; position:relative;}
-.score-ring svg{transform:rotate(-90deg);}
-.score-ring .pct{position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-size:34px; font-weight:800; color:var(--burg);}
+.badge{font-size:12px; font-weight:800; border-radius:12px; padding:3px 10px;}
+.badge.easy{background:#E6F4EC; color:var(--green);}
+.badge.med{background:#FDF3D7; color:#8A6D00;}
+.badge.hard{background:#FDECEA; color:var(--red);}
+/* source tag (on every question) */
+.srctag{display:inline-block; background:var(--pale,#FBF3E7); color:var(--navy); border:1px solid var(--sky); border-radius:999px; padding:3px 10px; font-size:12px; font-weight:700; line-height:1.5;}
+.srctag.special{background:var(--navy); color:#fff; border-color:var(--navy);}
+/* level filter */
+.levels{display:flex; gap:8px; flex-wrap:wrap; margin-top:14px;}
+.lvl{border:1.5px solid var(--sky); background:#fff; color:var(--navy); border-radius:20px; padding:7px 16px; font-size:14px; font-weight:700; cursor:pointer; font-family:inherit;}
+.lvl.on{background:var(--navy); color:#fff; border-color:var(--navy);}
+/* generic buttons (also used by the timer snippet's injected time-up card) */
+.card{background:#fff; border:1px solid #E4CFB8; border-radius:16px; padding:20px; margin-top:16px; box-shadow:0 2px 10px rgba(124,45,62,.07);}
+.btn{display:block; width:100%; background:var(--navy); color:#fff; border:none; border-radius:12px; padding:14px; font-size:17px; font-weight:800; cursor:pointer; font-family:inherit; margin-top:16px;}
+.btn:hover{background:var(--navy-d);}
+.btn.ghost{background:#fff; color:var(--navy); border:1.5px solid var(--navy); margin-top:10px;}
+.btn:disabled{opacity:.5; cursor:default;}
+.small{font-size:13px; color:var(--txt-mid); text-align:center; margin-top:10px; line-height:1.7;}
+.legend{background:var(--pale,#FBF3E7); border:1px solid #B9CBDD; border-radius:12px; padding:12px 14px; margin-top:14px; font-size:13.5px; line-height:2; color:var(--txt-hi);}
+.legend b{color:var(--navy);}
+.legend .srctag{margin:0 2px;}
+/* timer-snippet injected bar: keep it inside the page margins on the quiz screen */
+/* timer-snippet injected time-up card lives in #tq-host (outside the screens) */
+
+/* ---- SUMMARY / RESULTS ---- */
+.results-hero{text-align:center; padding:36px 0 18px;}
+.results-ring{width:150px; height:150px; margin:0 auto 20px; position:relative;}
+.results-ring svg{transform:rotate(-90deg); width:100%; height:100%;}
+.results-ring .bg-ring{fill:none; stroke:rgba(124,45,62,0.08); stroke-width:9;}
+.results-ring .fg-ring{fill:none; stroke:url(#ringGradBig); stroke-width:9; stroke-linecap:round;
+  transition:stroke-dashoffset 1s cubic-bezier(.2,.8,.2,1);}
+.results-ring .pct-big{position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center;}
+.results-ring .pct-big b{font-size:36px; font-family:'JetBrains Mono',monospace; font-weight:700;}
+.results-ring .pct-big span{font-size:11.5px; color:var(--txt-lo); margin-top:2px;}
+.results-hero h2{font-size:19px; font-weight:800; margin-bottom:6px;}
+.results-hero p{color:var(--txt-mid); font-size:13.5px;}
+.results-stats{display:flex; gap:10px; margin:20px 0;}
+.rstat{flex:1; text-align:center; background:var(--glass); border:1px solid var(--glass-brd); border-radius:14px;
+  padding:16px 10px;}
+.rstat .n{font-family:'JetBrains Mono',monospace; font-size:22px; font-weight:700;}
+.rstat .l{font-size:11.5px; color:var(--txt-lo); margin-top:3px;}
+.rstat.known .n{color:var(--green);}
+.rstat.unknown .n{color:var(--red);}
+.results-actions{display:flex; gap:10px;}
+.review-section{margin:26px 0 100px;}
+.review-section h3{font-size:14px; font-weight:700; margin-bottom:12px; display:flex; align-items:center; gap:8px;}
+.review-item{background:var(--glass); border:1px solid var(--glass-brd); border-radius:14px; padding:16px;
+  margin-bottom:10px; cursor:pointer;}
+.review-item .rq{font-size:13.5px; font-weight:600; line-height:1.55; direction:ltr; text-align:left;}
+.review-item .ra{display:none; margin-top:10px; border-top:1px solid var(--glass-brd); padding-top:10px;
+  direction:ltr; text-align:left;}
+.review-item.open .ra{display:block;}
+.review-item .ra .ans-sub{font-size:12.5px;}
+.review-item .ra p{font-size:12.5px; line-height:1.6; color:var(--txt-mid); margin:5px 0;}
+.review-item .ra ol{margin:5px 0; padding-left:18px;}
+.review-item .ra ol li{font-size:12.5px; line-height:1.55; margin-bottom:5px;}
+.review-item .ra ol li::marker{color:var(--navy); font-weight:700;}
+.empty-review{text-align:center; padding:30px 20px; color:var(--txt-lo); font-size:13.5px;}
+.footer-credit{text-align:center; padding:26px 0 calc(30px + env(safe-area-inset-bottom));
+  font-size:11.5px; color:var(--txt-lo); font-family:'JetBrains Mono',monospace;}
 .res-line{text-align:center; font-size:16px; line-height:2;}
-.res-line b{color:var(--burg);}
-table.res{width:100%; border-collapse:collapse; margin-top:12px; font-size:14px;}
-table.res td, table.res th{border:1px solid #ead9c9; padding:8px; text-align:center;}
-table.res th{background:var(--burg); color:#fff;}
+.res-line b{color:var(--navy);}
+table.res{width:100%; border-collapse:collapse; margin-top:12px; font-size:14px; background:#fff;}
+table.res td, table.res th{border:1px solid #E4CFB8; padding:8px; text-align:center;}
+table.res th{background:var(--navy); color:#fff;}
+footer{text-align:center; font-size:12px; color:var(--txt-mid); margin-top:26px; line-height:1.8;}
+footer b{color:var(--navy);}
 .hidden{display:none !important;}
-footer{text-align:center; font-size:12px; color:var(--mut); margin-top:26px; line-height:1.8;}
+/* ---- fixed top strip: dua + rotating dhikr ---- */
+.top-strip{position:fixed; top:0; left:0; right:0; z-index:60;
+  display:flex; align-items:center; justify-content:space-between; gap:10px;
+  padding:9px 14px;
+  background:linear-gradient(90deg, rgba(124,45,62,0.10), rgba(184,145,47,0.08));
+  border-bottom:1px solid var(--glass-brd);}
+.top-strip .dua{font-size:11px; color:var(--txt-mid); white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+.top-strip .dua b{color:var(--navy);}
+.dhikr{font-size:11px; font-weight:700; color:var(--amber); white-space:nowrap; transition:opacity .45s; flex-shrink:0;}
+.dhikr.fade{opacity:0;}
+/* ---- requeue time chips ---- */
+.time-row{display:flex; gap:8px; margin-top:10px; flex-wrap:wrap;}
+.time-row.disabled{opacity:0.3; pointer-events:none;}
+.time-chip{background:rgba(124,45,62,0.03); border:1px solid var(--glass-brd); border-radius:999px;
+  padding:8px 16px; font-size:12.5px; color:var(--txt-mid); cursor:pointer; transition:.15s;
+  font-family:'JetBrains Mono',monospace;}
+.time-chip.active{background:var(--sky-dim); border-color:var(--sky); color:var(--txt-hi);}
+/* ---- missed bin ---- */
+.missed-bin{display:flex; align-items:center; justify-content:space-between; gap:10px;
+  background:linear-gradient(90deg, rgba(138,109,0,0.10), rgba(179,38,30,0.06));
+  border:1px solid rgba(138,109,0,0.35); border-radius:var(--radius-sm);
+  padding:14px 16px; margin-bottom:12px;}
+.missed-bin b{font-size:13.5px; display:block;}
+.missed-bin span{font-size:11.5px; color:var(--txt-lo); font-family:'JetBrains Mono',monospace;}
+.toast{position:fixed; bottom:110px; left:50%; transform:translateX(-50%) translateY(10px); z-index:70;
+  background:rgba(124,45,62,0.95); border:1px solid var(--navy); color:#fff;
+  font-size:13px; font-weight:600; padding:10px 20px; border-radius:999px;
+  opacity:0; pointer-events:none; transition:.3s; white-space:nowrap;}
+.toast.show{opacity:1; transform:translateX(-50%) translateY(0);}
+::-webkit-scrollbar{width:6px;}
+::-webkit-scrollbar-thumb{background:rgba(124,45,62,0.20); border-radius:99px;}
+@media (max-width:400px){
+  .fc-front .qtitle{font-size:16.5px;}
+  .hero h1{font-size:22px;}
+}
+
+.brand-signature{font-family:'Great Vibes',cursive;font-size:40px;line-height:1.2;
+  text-align:center;color:#7C2D3E;padding:14px 10px 2px;position:relative;z-index:2;
+  text-shadow:0 2px 18px rgba(184,145,47,.35);}
+.brand-sub{text-align:center;font-size:11px;color:var(--txt-lo);letter-spacing:2px;
+  position:relative;z-index:2;padding-bottom:4px;}
+.watermark{position:fixed;inset:0;z-index:999;pointer-events:none;display:flex;
+  align-items:center;justify-content:center;overflow:hidden;}
+.watermark span{font-family:'Great Vibes',cursive;font-size:72px;color:rgba(124,45,62,.055);
+  transform:rotate(-28deg);white-space:nowrap;user-select:none;}
+.ans-box{border:1px solid rgba(124,45,62,.35);background:rgba(124,45,62,.05);
+  border-radius:14px;padding:16px 18px;}
+.ans-label{font-size:13px;font-weight:800;color:var(--navy);margin-bottom:10px;}
+.fc-back{overflow-y:auto;}
+@media(max-width:520px){.brand-signature{font-size:32px}.watermark span{font-size:48px}}
 /* O.Nursing — QR-only: no copying, no printing */
 body{ -webkit-user-select:none; -moz-user-select:none; -ms-user-select:none; user-select:none; }
-textarea{ -webkit-user-select:text; -moz-user-select:text; -ms-user-select:text; user-select:text; }
+textarea, input{ -webkit-user-select:text; -moz-user-select:text; -ms-user-select:text; user-select:text; }
 #print-note{ display:none; }
-@media print{ body *{ display:none !important; } #print-note{ display:block !important; text-align:center; font-size:16px; font-weight:700; color:#7c2d3e; margin-top:40%; } }
+@media print{ body *{ display:none !important; } #print-note{ display:block !important; text-align:center; font-size:16px; font-weight:700; color:#7C2D3E; margin-top:40%; } }
+
+/* ---- HOME: two-column layout with sticky registration side panel (2026-11-26) ---- */
+#screen-home .wrap{max-width:1060px;}
+#home.home-layout{display:flex; gap:18px; align-items:flex-start;}
+#home .home-main{flex:1; min-width:0;}
+#tq-side{flex:0 0 264px; position:sticky; top:16px; background:var(--glass); border:1.5px solid var(--glass-brd); border-radius:var(--radius); padding:16px;}
+#tq-side .sel-count{display:block; margin-bottom:10px; text-align:center;}
+#tq-side #btn-start{width:100%;}
+#tq-side.hidden{display:none;}
+@media (max-width:860px){
+  #home.home-layout{flex-direction:column;}
+  #tq-side{position:static; flex:none; width:100%; order:-1; padding:12px 14px;}
+}
 </style>
+<style>@font-face{font-family:'Great Vibes';font-style:normal;font-weight:400;font-display:swap;src:url(data:font/woff2;base64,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) format('woff2');}</style>
+<style>
+/* owner 23:40: buttons close to the card, not at page bottom */
+.flashcard{flex:none; height:min(50vh,500px); min-height:340px; max-height:none;}
+.fc-inner{min-height:0; max-height:none;}
+.mark-row{padding-top:14px;}
+</style>
+<style>
+/* owner 23:52 screenshot match */
+.hero h1{font-size:clamp(19px,2.7vw,26px); white-space:nowrap;}
+@media (max-width:640px){.hero h1{white-space:normal; font-size:21px;}}
+:root{--bg-0:#F6EEE1; --bg-1:#FBF6EC; --glass-brd:#E7D6BE;}
+.topic-card.checked{background:linear-gradient(90deg, rgba(124,45,62,0.05), rgba(184,145,47,0.04));}
+.tq-group{margin-bottom:14px;}
+.tq-label{font-size:13px; font-weight:800; margin-bottom:8px; color:var(--txt-hi);}
+.tq-row{display:flex; gap:8px;}
+.tq-opt{flex:1; background:rgba(124,45,62,0.03); border:1px solid var(--glass-brd); border-radius:11px;
+  padding:10px 6px; text-align:center; font-size:13px; font-weight:700; color:var(--txt-mid);
+  cursor:pointer; font-family:'Tajawal',sans-serif; line-height:1.5;}
+.tq-opt small{font-size:10.5px; font-weight:500; color:var(--txt-lo);}
+.tq-opt.on{background:linear-gradient(135deg, rgba(124,45,62,0.10), rgba(184,145,47,0.10));
+  border-color:var(--navy); color:var(--txt-hi);}
+.tq-custom{width:100%; margin-top:8px; padding:10px 12px; border:1px solid var(--glass-brd);
+  border-radius:11px; font-family:'Tajawal',sans-serif; font-size:13px; background:#fff; color:var(--txt-hi);}
+.tq-note{font-size:11.5px; color:var(--txt-lo); line-height:1.8; margin-top:10px;}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var timed=document.getElementById('tq-timed'), untimed=document.getElementById('tq-untimed'),
+      wrap=document.getElementById('tq-dur-wrap');
+  function mode(t){ timed.classList.toggle('on',t); untimed.classList.toggle('on',!t);
+    wrap.style.display=t?'':'none'; }
+  timed.addEventListener('click',function(){mode(true);});
+  untimed.addEventListener('click',function(){mode(false);});
+  wrap.querySelectorAll('[data-min]').forEach(function(b){ b.addEventListener('click',function(){
+    wrap.querySelectorAll('[data-min]').forEach(function(x){x.classList.remove('on');});
+    b.classList.add('on'); document.getElementById('tq-custom').value=''; });});
+});
+</script>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <div class="brand"><span class="star">✦</span> O<span class="dot">.</span>Nursing <span class="star">✦</span></div>
-    <div class="sub">بنك أسئلة — الترم الثاني • تمريض الصحة النفسية</div>
-    <div class="rule"></div>
-  </header>
 
-  <!-- HOME -->
-  <div id="home" class="card">
-    <h1>الموضوع التاسع: مقدمة عن النواقل العصبية في المخ<span class="en">Topic 9 — Introduction about Brain Neurotransmitters</span></h1>
-    <div class="meta">
-      <span class="pill">40 سؤال</span>
-      <span class="pill soft">اختيار من متعدد + صح وخطأ + مقالي</span>
-      <span class="pill soft">متدرجة: سهل ← متوسط ← صعب</span>
-    </div>
-    <p style="margin-top:12px; font-size:14.5px; line-height:1.9;">أسئلة إضافية شاملة كل أفكار الموضوع: النواقل العصبية رسل المخ، الأحماض الأمينية والأساسية منها، نقص الأحماض وأثره، والاختلالات العشرة المرتبطة بالفصام — مع <b>تلميح</b> لكل سؤال وشرح بعد الإجابة.</p>
-    <div class="levels" id="levels">
-      <button class="lvl on" data-lvl="all">الكل (40)</button>
-      <button class="lvl" data-lvl="easy">سهل (15)</button>
-      <button class="lvl" data-lvl="med">متوسط (15)</button>
-      <button class="lvl" data-lvl="hard">صعب (10)</button>
-    </div>
-    <button class="btn" id="btn-start">ابدأ الأسئلة ←</button>
-    <button class="btn ghost hidden" id="btn-resume">كمّل من حيث توقفت</button>
-    <div class="small" id="home-stats"></div>
-  </div>
-
-  <!-- QUIZ -->
-  <div id="quiz" class="card hidden">
-    <div class="prog"><i id="prog-fill"></i></div>
-    <div class="qtop"><span id="q-count"></span><span id="q-badge"></span><span id="q-score"></span></div>
-    <div class="q" id="q-stem"></div>
-    <div id="q-body"></div>
-    <button class="hintbtn" id="btn-hint">💡 تلميح</button>
-    <div class="hint" id="q-hint"></div>
-    <div class="explain" id="q-explain"></div>
-    <div class="model" id="q-model"></div>
-    <button class="btn hidden" id="btn-next">السؤال التالي ←</button>
-    <button class="btn hidden" id="btn-finish">عرض النتيجة</button>
-  </div>
-
-  <!-- RESULTS -->
-  <div id="results" class="card hidden" style="text-align:center;">
-    <h1>النتيجة</h1>
-    <div class="score-ring">
-      <svg width="150" height="150" viewBox="0 0 150 150">
-        <circle cx="75" cy="75" r="65" fill="none" stroke="#eee" stroke-width="10"/>
-        <circle id="ring-fg" cx="75" cy="75" r="65" fill="none" stroke="#7C2D3E" stroke-width="10" stroke-linecap="round" stroke-dasharray="408" stroke-dashoffset="408"/>
-      </svg>
-      <div class="pct" id="res-pct">0%</div>
-    </div>
-    <div class="res-line" id="res-line"></div>
-    <table class="res" id="res-table"></table>
-    <button class="btn" id="btn-retry">إعادة الأسئلة</button>
-    <button class="btn ghost" id="btn-home">رجوع للموضوع التاسع</button>
-  </div>
-
-  <footer>O.Nursing • Dr: Abdullah Shawky<br>الأسئلة من محتوى المحاضرة وأسئلة امتحانات دبلوم المعاهد الفنية الصحية<br><b style="color:#7c2d3e;">الأسئلة خاصة بـ O.Nursing — ممنوع النسخ والنقل</b></footer>
-  <div id="print-note">الأسئلة خاصة بـ O.Nursing — ممنوع النسخ والنقل</div>
+<div class="bg-pulse">
+  <svg viewBox="0 0 400 800" preserveAspectRatio="xMidYMid slice">
+    <g class="giant-target" transform="translate(200,400)">
+      <circle r="230" fill="#7C2D3E" opacity="0.04"/>
+      <circle r="230" fill="none" stroke="#7C2D3E" stroke-width="2" opacity="0.14"/>
+      <circle r="184" fill="#B8912F" opacity="0.05"/>
+      <circle r="184" fill="none" stroke="#B8912F" stroke-width="2" opacity="0.18"/>
+      <circle r="138" fill="#7C2D3E" opacity="0.05"/>
+      <circle r="138" fill="none" stroke="#7C2D3E" stroke-width="2" opacity="0.16"/>
+      <circle r="92" fill="#B8912F" opacity="0.06"/>
+      <circle r="92" fill="none" stroke="#B8912F" stroke-width="2" opacity="0.20"/>
+      <circle r="46" fill="#7C2D3E" opacity="0.06"/>
+      <circle r="46" fill="none" stroke="#7C2D3E" stroke-width="2" opacity="0.20"/>
+      <circle r="14" fill="#7C2D3E" opacity="0.35"/>
+      <g class="target-spin">
+        <circle r="255" fill="none" stroke="#B8912F" stroke-width="1.5" stroke-dasharray="4 14" opacity="0.20"/>
+      </g>
+    </g>
+  </svg>
 </div>
+
+<div class="top-strip">
+  <span class="dhikr" id="dhikr">سبحان الله وبحمده</span>
+  <span class="dua">لا تنسوا الدعاء لنا ولوالدينا — <b>بالتوفيق 🤲</b></span>
+</div>
+
+<div class="watermark"><span>O.Nursing</span></div>
+
+<!-- timer-snippet time-up card host: FIRST .wrap in the document, OUTSIDE the
+     screens, so the card stays visible when the quiz screen is hidden on expiry -->
+<div class="wrap" id="tq-host"></div>
+
+<div class="app">
+  <div class="brand-signature">O.Nursing</div>
+  <div class="brand-sub">PSYCHIATRIC MENTAL HEALTH NURSING • TOPIC 9</div>
+
+  <!-- =============== HOME =============== -->
+  <section id="screen-home" class="screen active">
+    <div class="wrap">
+      <div id="home" class="home-layout">
+      <aside class="tq-side" id="tq-side">
+        <span class="sel-count" id="sel-count">4 أقسام محددة</span>
+        <div class="tq-group"><div class="tq-label">نوع الاختبار</div>
+          <div class="tq-row">
+            <button type="button" class="tq-opt on" id="tq-timed">⏱ موقوت<br><small>(بمدة تختارها)</small></button>
+            <button type="button" class="tq-opt" id="tq-untimed">غير موقوت<br><small>(بدون حد زمني)</small></button>
+          </div></div>
+        <div class="tq-group" id="tq-dur-wrap"><div class="tq-label">المدة (بالدقائق)</div>
+          <div class="tq-row">
+            <button type="button" class="tq-opt on" data-min="60">1 ساعة</button>
+            <button type="button" class="tq-opt" data-min="120">2 ساعتان</button>
+            <button type="button" class="tq-opt" data-min="180">3 ساعات</button>
+          </div>
+          <input class="tq-custom" id="tq-custom" type="number" min="15" max="600" placeholder="مدة أخرى (15–600 دقيقة)">
+          <p class="tq-note">اختيار موقوت أو غير موقوت — انت اللي تختار. لو قفلت الصفحة ودخلت تاني، المحاولة بتكمل من مطرح ما وقفت.</p>
+        </div>
+        <button class="btn-primary" id="btn-start">
+          ابدأ
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg>
+        </button>
+      </aside>
+      <div class="home-main">
+        <div class="topbar">
+          <div class="brand">
+            <div class="brand-mark">🩺</div>
+            <div class="brand-text">
+              <b>Psychiatric Mental Health Nursing — Topic 9</b>
+              <span>Introduction about Brain Neurotransmitters</span>
+            </div>
+          </div>
+          <button class="pill-btn" id="btn-reset-all">مسح كل التقدم</button>
+        </div>
+
+        <div class="hero">
+          <h1>Topic 9: <span class="accent">Introduction about Brain Neurotransmitters</span></h1>
+          <p>مذكرة التمريض النفسي — Topic 9 • أسئلة (60 سؤال) + بطاقات مراجعة (30 بطاقة) — منها أسئلة منقولة من المذكرة وأسئلة مولّدة من محتوى الموضوع</p>
+        </div>
+
+        <div class="stats-row">
+          <div class="stat-chip navy">
+            <div class="n" id="stat-total">60</div>
+            <div class="l">سؤال اختبار</div>
+          </div>
+          <div class="stat-chip sky">
+            <div class="n" id="stat-topics">30</div>
+            <div class="l">بطاقة مراجعة</div>
+          </div>
+          <div class="stat-chip green">
+            <div class="n" id="stat-known">0%</div>
+            <div class="l">بطاقات عارفها</div>
+          </div>
+        </div>
+
+        <div class="section-label">
+          <span>اختار الأقسام للبدء</span>
+          <button class="sel-all" id="btn-select-all">اختار الكل</button>
+        </div>
+
+        <div class="missed-bin" id="missed-bin">
+          <div><b>⭐ البطاقات اللي مش عارفها</b><span id="missed-count"></span></div>
+          <button class="pill-btn" id="btn-review-missed">مراجعة سريعة</button>
+        </div>
+
+        <div class="topic-list" id="topic-list"></div>
+
+        <div class="legend"><b>مصادر الأسئلة:</b> كل سؤال مكتوب عليه مصدره — <span class="srctag">منقول من المذكرة</span> أسئلة صفحة أسئلة Topic 9 المنقولة للبنك • <span class="srctag">مولّد من المحتوى</span> أسئلة وبطاقات من شرح الموضوع في المذكرة بصفحته وقسمه</div>
+
+        <div class="levels" id="levels">
+          <button class="lvl on" data-lvl="all">الكل (60)</button>
+          <button class="lvl" data-lvl="easy">سهل (22)</button>
+          <button class="lvl" data-lvl="med">متوسط (26)</button>
+          <button class="lvl" data-lvl="hard">صعب (12)</button>
+        </div>
+
+        <p style="margin-top:12px; font-size:14.5px; line-height:1.9;">أسئلة شاملة كل أفكار الموضوع 9 — Introduction about Brain Neurotransmitters (مقدمة عن النواقل العصبية في المخ) — مع <b>تلميح</b> لكل سؤال وشرح بعد الإجابة. تحت الاختبار هتلاقي <b>بطاقات المراجعة</b> (تعريفات وقوائم وفلاش كاردز).</p>
+        <div class="small" id="home-stats"></div>
+        <button class="btn ghost hidden" id="btn-resume">كمّل من حيث توقفت</button>
+
+        <footer>O.Nursing<br>الأسئلة من محتوى مذكرة التمريض النفسي — Topic 9<br><b>الأسئلة خاصة بـ O.Nursing — ممنوع النسخ والنقل</b></footer>
+      </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- =============== SETTINGS =============== -->
+  <section id="screen-settings" class="screen">
+    <div class="wrap">
+      <div class="topbar">
+        <button class="pill-btn" id="btn-back-home">‹ رجوع للرئيسية</button>
+      </div>
+
+      <div class="hero" style="padding-top:6px;">
+        <h1 style="font-size:21px;">قبل ما تبدأ</h1>
+        <p id="settings-subtitle">ظبط إعدادات جلسة المذاكرة</p>
+      </div>
+
+      <div class="settings-card">
+        <div class="progress-summary">
+          <div class="ring-big">
+            <svg viewBox="0 0 56 56">
+              <circle class="bg-ring" cx="28" cy="28" r="24"/>
+              <circle class="fg-ring" id="settings-ring" cx="28" cy="28" r="24"/>
+            </svg>
+            <div class="pct" id="settings-pct">0%</div>
+          </div>
+          <div class="progress-text">
+            <b id="settings-progress-txt">0 من 0 بطاقة معروفة</b>
+            <span id="settings-progress-sub">التقدم المحفوظ لهذا الاختيار</span>
+          </div>
+          <button class="clear-progress" id="btn-clear-selection-progress">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4a2 2 0 012-2h4a2 2 0 012 2v2m3 0l-1 14a2 2 0 01-2 2H7a2 2 0 01-2-2L4 6"/></svg>
+            امسح التقدم
+          </button>
+        </div>
+      </div>
+
+      <div class="settings-card">
+        <h3><span class="num">1</span> ابدأ بـ</h3>
+        <div class="opt-grid">
+          <div class="opt-btn active" data-group="scope" data-val="all">كل البطاقات</div>
+          <div class="opt-btn" data-group="scope" data-val="unknown">اللي مش عارفها بس</div>
+        </div>
+        <div class="queue-note" id="queue-note"></div>
+      </div>
+
+      <div class="settings-card">
+        <h3><span class="num">2</span> ترتيب البطاقات</h3>
+        <div class="opt-grid">
+          <div class="opt-btn active" data-group="shuffle" data-val="off">بالترتيب</div>
+          <div class="opt-btn" data-group="shuffle" data-val="on">عشوائي 🔀</div>
+        </div>
+      </div>
+
+      <div class="settings-card">
+        <h3><span class="num">3</span> إعادة عرض البطاقة الغلط</h3>
+        <div class="opt-grid">
+          <div class="opt-btn active" data-group="requeue" data-val="none">من غير إعادة</div>
+          <div class="opt-btn" data-group="requeue" data-val="time">بعد مدة معينة</div>
+          <div class="opt-btn" data-group="requeue" data-val="end" style="grid-column:1/3;">بعد ما البطاقات تخلص</div>
+        </div>
+        <div class="time-row disabled" id="requeue-time-row">
+          <div class="time-chip" data-mins="1">1 دقيقة</div>
+          <div class="time-chip active" data-mins="3">3 دقايق</div>
+          <div class="time-chip" data-mins="5">5 دقايق</div>
+          <div class="time-chip" data-mins="10">10 دقايق</div>
+        </div>
+      </div>
+
+      <div style="height:100px;"></div>
+    </div>
+
+    <div class="floating-bar">
+      <div class="wrap">
+        <button class="btn-primary" id="btn-start-study" style="width:100%;">
+          ابدأ المذاكرة 🩺
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== STUDY (flashcards) =============== -->
+  <section id="screen-study" class="screen">
+    <div class="wrap" style="flex:1; display:flex; flex-direction:column;">
+      <div class="study-header">
+        <div class="exit-btn" id="btn-exit-study">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg>
+        </div>
+        <div class="qbar-track"><div class="qbar-fill" id="qbar-fill"></div></div>
+        <div class="qcounter" id="qcounter">1 / 1</div>
+      </div>
+
+      <div class="card-meta">
+        <span class="card-sec" id="card-sec">SECTION</span>
+        <span class="ext-star hidden" id="card-ext">★ تكملة من خارج الملف</span>
+        <span class="review-badge hidden" id="card-review">🔁 مراجعة</span>
+        <span class="known-badge hidden" id="card-known">✓ عارفها</span>
+      </div>
+
+      <div class="flashcard" id="flashcard">
+        <div class="fc-inner">
+          <div class="fc-face fc-front">
+            <div class="qnum" id="fc-qnum">Q1</div>
+            <div class="qtitle" id="fc-qtitle">Question</div>
+            <div class="fc-src" id="fc-src"></div>
+            <div class="tap-hint">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4v6h6M20 20v-6h-6"/><path d="M4 10a8 8 0 0114-5M20 14a8 8 0 01-14 5"/></svg>
+              دوس على الكارت عشان تشوف الإجابة
+            </div>
+          </div>
+          <div class="fc-face fc-back" id="fc-answer"></div>
+        </div>
+      </div>
+
+      <div class="mark-row hidden" id="mark-row">
+        <button class="mark-btn dunno" id="btn-dunno">✗ لسه مش عارفها</button>
+        <button class="mark-btn know" id="btn-know">✓ عارفها</button>
+      </div>
+
+      <div class="study-nav">
+        <button class="nav-btn" id="btn-prev">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg>
+          اللي قبله
+        </button>
+        <button class="nav-btn" id="btn-shuffle" title="خلط البطاقات المتبقية">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>
+          خلط
+        </button>
+        <button class="nav-btn" id="btn-next-card">
+          اللي بعده
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== SUMMARY (flashcards) =============== -->
+  <section id="screen-summary" class="screen">
+    <div class="wrap">
+      <div class="topbar">
+        <button class="pill-btn" id="btn-summary-exit">‹ خروج</button>
+      </div>
+
+      <div class="results-hero">
+        <div class="results-ring">
+          <svg viewBox="0 0 150 150">
+            <circle class="bg-ring" cx="75" cy="75" r="65"/>
+            <circle class="fg-ring" id="results-ring" cx="75" cy="75" r="65"/>
+          </svg>
+          <div class="pct-big">
+            <b id="results-pct">0%</b>
+            <span>نسبة البطاقات اللي عارفها</span>
+          </div>
+        </div>
+        <h2 id="results-title">خلصت الجلسة 🎉</h2>
+        <p id="results-sub">راجع البطاقات اللي لسه مش عارفها تحت</p>
+      </div>
+
+      <div class="results-stats">
+        <div class="rstat known">
+          <div class="n" id="results-known">0</div>
+          <div class="l">عارفها</div>
+        </div>
+        <div class="rstat unknown">
+          <div class="n" id="results-unknown">0</div>
+          <div class="l">مش عارفها</div>
+        </div>
+        <div class="rstat">
+          <div class="n" id="results-total">0</div>
+          <div class="l">إجمالي</div>
+        </div>
+      </div>
+
+      <div class="results-actions">
+        <button class="nav-btn" id="btn-retry-unknown">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><path d="M4 4v6h6M20 20v-6h-6"/><path d="M4 10a8 8 0 0114-5M20 14a8 8 0 01-14 5"/></svg>
+          ذاكر اللي مش عارفها
+        </button>
+        <button class="nav-btn" id="btn-go-home-2">🏠 الرئيسية</button>
+      </div>
+
+      <div class="review-section">
+        <h3>البطاقات اللي لسه مش عارفها — دوس عشان تشوف الإجابة</h3>
+        <div id="review-list"></div>
+      </div>
+
+      <div class="footer-credit">O.Nursing • Dr. Abdullah Shawky</div>
+    </div>
+  </section>
+
+  <!-- =============== QUIZ (scored MCQ + True/False, same flip-card design) =============== -->
+  <section id="quiz" class="screen">
+    <div class="wrap" style="flex:1; display:flex; flex-direction:column;">
+      <div class="study-header">
+        <div class="exit-btn" id="btn-quiz-exit">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg>
+        </div>
+        <div class="qbar-track"><div class="qbar-fill" id="prog-fill"></div></div>
+        <div class="qcounter" id="q-count">1 / 36</div>
+      </div>
+
+      <div class="card-meta">
+        <span class="card-sec" id="quiz-sec">MCQ</span>
+        <span id="q-badge"></span>
+        <span class="qcounter" id="q-score">صح: 0 / 0</span>
+      </div>
+
+      <div class="flashcard quiz-card" id="quiz-card">
+        <div class="fc-inner" id="quiz-inner">
+          <div class="fc-face fc-front quiz-front">
+            <div class="qnum" id="quiz-qnum">M4</div>
+            <div class="q" id="q-stem"></div>
+            <div class="qsrc" id="q-src"></div>
+            <div id="q-body"></div>
+            <button class="hintbtn" id="btn-hint">💡 تلميح</button>
+            <div class="hint" id="q-hint"></div>
+            <div class="tap-hint">اختار إجابة — وبعدها الكارت هيتقلب ويظهر الشرح</div>
+          </div>
+          <div class="fc-face fc-back quiz-back">
+            <div class="ans-box">
+              <div class="ans-label">الشرح</div>
+              <div class="explain" id="q-explain"></div>
+              <div class="model" id="q-model"></div>
+            </div>
+            <div class="tap-hint">اضغط على الكارت للرجوع للسؤال</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="study-nav">
+        <button class="nav-btn hidden" id="btn-next">السؤال التالي ←</button>
+        <button class="nav-btn hidden" id="btn-finish">عرض النتيجة</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== RESULTS (scored) =============== -->
+  <section id="results" class="screen">
+    <div class="wrap">
+      <div class="topbar">
+        <button class="pill-btn" id="btn-home">‹ رجوع للموديول الرابع</button>
+      </div>
+
+      <div class="results-hero">
+        <div class="results-ring">
+          <svg viewBox="0 0 150 150">
+            <circle class="bg-ring" cx="75" cy="75" r="65"/>
+            <circle class="fg-ring" id="ring-fg" cx="75" cy="75" r="65" stroke-dasharray="408" stroke-dashoffset="408"/>
+          </svg>
+          <div class="pct-big">
+            <b id="res-pct">0%</b>
+            <span>النتيجة</span>
+          </div>
+        </div>
+        <h2>النتيجة</h2>
+        <div class="res-line" id="res-line"></div>
+      </div>
+
+      <table class="res" id="res-table"></table>
+
+      <div class="results-actions" style="margin-top:16px;">
+        <button class="nav-btn" id="btn-retry">إعادة الأسئلة</button>
+      </div>
+
+      <div class="footer-credit">O.Nursing • Dr. Abdullah Shawky</div>
+    </div>
+  </section>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<svg width="0" height="0" style="position:absolute;">
+  <defs>
+    <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7C2D3E"/>
+      <stop offset="100%" stop-color="#B8912F"/>
+    </linearGradient>
+    <linearGradient id="ringGradBig" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7C2D3E"/>
+      <stop offset="100%" stop-color="#B8912F"/>
+    </linearGradient>
+  </defs>
+</svg>
+<div id="print-note">الأسئلة خاصة بـ O.Nursing — ممنوع النسخ والنقل</div>
 
 <script>
 const QUESTIONS = [
-  {"id": 1, "level": "easy", "type": "mcq", "q": "Neurotransmitters are:", "options": ["Hormones secreted by the thyroid gland.", "The messengers in the brain.", "Enzymes that digest protein.", "White blood cells that fight infection."], "correct": 1, "hint": "Messengers — they carry messages in the brain.", "explain": "<b>Neurotransmitters</b> are <b>the messengers in the brain</b>."},
-  {"id": 2, "level": "easy", "type": "mcq", "q": "Neurotransmitters are made from:", "options": ["Fatty acids.", "Glucose.", "Amino acids.", "Vitamins only."], "correct": 2, "hint": "The building blocks are amino acids.", "explain": "Neurotransmitters are made from <b>amino acids</b>."},
-  {"id": 3, "level": "easy", "type": "mcq", "q": "Essential amino acids are amino acids that:", "options": ["Can be made in the body.", "Need to be derived from protein in the diet.", "Are not needed by the brain.", "Convert directly into glucose."], "correct": 1, "hint": "Essential = the body cannot make them — they must come from food.", "explain": "<b>Essential amino acids</b> need to be derived from <b>protein in the diet</b>, because the body cannot make them."},
-  {"id": 4, "level": "easy", "type": "mcq", "q": "Some amino acids convert directly into:", "options": ["Glucose.", "Neurotransmitters.", "Hormones.", "Red blood cells."], "correct": 1, "hint": "Directly — no middle step.", "explain": "Some amino acids convert <b>directly</b> into <b>neurotransmitters</b>."},
-  {"id": 5, "level": "easy", "type": "tf", "q": "Neurotransmitters are the messengers in the brain.", "correct": true, "hint": "The lecture calls them exactly that.", "explain": "TRUE — neurotransmitters are <b>the messengers in the brain</b>."},
-  {"id": 6, "level": "easy", "type": "tf", "q": "All amino acids can be made in the body.", "correct": false, "hint": "Some must come from the diet.", "explain": "FALSE — some amino acids can be made in the body, but others <b>need to be derived from protein in the diet</b> (the essential amino acids)."},
-  {"id": 7, "level": "easy", "type": "mcq", "q": "A deficiency in certain amino acids may leave someone feeling:", "options": ["Energetic and highly motivated.", "Depressed.", "Cheerful and fully relaxed.", "Hungry all the time."], "correct": 1, "hint": "One of the four feelings listed in the lecture.", "explain": "A deficiency in certain amino acids may leave someone feeling <b>depressed</b> (as well as apathetic, unmotivated and unable to relax)."},
-  {"id": 8, "level": "easy", "type": "mcq", "q": "A deficiency in certain amino acids may leave someone feeling:", "options": ["Apathetic.", "Excited.", "Talkative.", "Sleepy after every meal."], "correct": 0, "hint": "Apathetic = not caring, indifferent.", "explain": "A deficiency in certain amino acids may leave someone feeling <b>apathetic</b>."},
-  {"id": 9, "level": "easy", "type": "mcq", "q": "A deficiency in certain amino acids may leave someone feeling:", "options": ["Highly motivated.", "Unmotivated.", "Overly confident.", "Very hungry."], "correct": 1, "hint": "The opposite of motivated.", "explain": "A deficiency in certain amino acids may leave someone feeling <b>unmotivated</b>."},
-  {"id": 10, "level": "easy", "type": "mcq", "q": "A deficiency in certain amino acids may leave someone:", "options": ["Able to relax easily.", "Unable to relax.", "Sleeping 12 hours a day.", "Full of energy."], "correct": 1, "hint": "One of the four feelings — the relaxation one.", "explain": "A deficiency in certain amino acids may leave someone <b>unable to relax</b>."},
-  {"id": 11, "level": "easy", "type": "mcq", "q": "Which vitamin deficiency is listed among the imbalances associated with Schizophrenia?", "options": ["B3 & C Deficiency.", "Vitamin D excess.", "Vitamin A excess.", "Vitamin K Deficiency."], "correct": 0, "hint": "Two vitamins in one box: B3 and C.", "explain": "<b>B3 &amp; C Deficiency</b> is one of the ten imbalances in the book's figure."},
-  {"id": 12, "level": "easy", "type": "mcq", "q": "Heavy Metal Toxicity is:", "options": ["A vitamin deficiency.", "One of the imbalances associated with Schizophrenia.", "A type of hallucination.", "A psychological intervention."], "correct": 1, "hint": "It is one of the ten boxes in the figure.", "explain": "<b>Heavy Metal Toxicity</b> is listed among the nutrient and physiological imbalances associated with Schizophrenia."},
-  {"id": 13, "level": "easy", "type": "mcq", "q": "Hypoglycemia means:", "options": ["High blood sugar.", "Low blood sugar.", "High blood pressure.", "Low body temperature."], "correct": 1, "hint": "Hypo = low; glycemia = blood sugar.", "explain": "<b>Hypoglycemia</b> is low blood sugar, and it is one of the imbalances in the figure."},
-  {"id": 14, "level": "easy", "type": "mcq", "q": "Which glands are mentioned in the imbalances figure?", "options": ["Thyroid & Adrenal.", "Pituitary & Pineal.", "Pancreas & Liver.", "Kidney & Spleen."], "correct": 0, "hint": "Two glands — one in the neck, one above the kidney.", "explain": "<b>Thyroid &amp; Adrenal Dysfunction</b> is one of the ten imbalances."},
-  {"id": 15, "level": "easy", "type": "tf", "q": "Essential amino acids come from protein in the diet.", "correct": true, "hint": "That is what makes them essential.", "explain": "TRUE — essential amino acids <b>need to be derived from protein in the diet</b>."},
-  {"id": 16, "level": "med", "type": "mcq", "q": "If the diet does not provide adequate amounts of amino acids:", "options": ["More neurotransmitters are produced.", "Sufficient neurotransmitters may not be produced.", "The neurons stop working completely.", "Nothing changes in the brain."], "correct": 1, "hint": "Less raw material = less product.", "explain": "If the diet does not provide adequate amino acids, <b>sufficient neurotransmitters may not be produced</b>."},
-  {"id": 17, "level": "med", "type": "mcq", "q": "Insufficient neurotransmitter production may create:", "options": ["Problematic communication between neurons.", "Stronger bones.", "Faster digestion.", "Better eyesight."], "correct": 0, "hint": "The messengers are short — so the messages fail.", "explain": "Insufficient neurotransmitters may create <b>problematic communication between neurons</b>."},
-  {"id": 18, "level": "med", "type": "mcq", "q": "EFA Deficiency is linked in the figure to:", "options": ["Oxidative Stress.", "Mal-absorption.", "Neuroleptic Palliation.", "Heavy metal toxicity."], "correct": 0, "hint": "EFA = essential fatty acids — the stress is oxidative.", "explain": "<b>EFA Deficiency</b> is linked to <b>Oxidative Stress</b>."},
-  {"id": 19, "level": "med", "type": "mcq", "q": "Which imbalance involves inadequate nutrition, mal-absorption and food allergy?", "options": ["Undermethylation.", "B3 & C Deficiency.", "Digestive Dysfunction.", "Receptor Imbalance."], "correct": 2, "hint": "Nutrition, absorption and food allergy all belong to digestion.", "explain": "<b>Digestive Dysfunction</b> involves <b>inadequate nutrition, mal-absorption and food allergy</b>."},
-  {"id": 20, "level": "med", "type": "mcq", "q": "Undermethylation is linked in the figure to:", "options": ["Heavy metal toxicity.", "Neurotransmitter Deficiency.", "High blood sugar.", "Excess vitamin C."], "correct": 1, "hint": "Under-methylation = too little methylation — and too few messengers.", "explain": "<b>Undermethylation</b> is linked to <b>Neurotransmitter Deficiency</b>."},
-  {"id": 21, "level": "med", "type": "mcq", "q": "Receptor Imbalance is linked in the figure to:", "options": ["Neuroleptic Palliation.", "Food allergy.", "Oxidative stress.", "Mal-absorption."], "correct": 0, "hint": "Receptors + neuroleptic (antipsychotic) palliation.", "explain": "<b>Receptor Imbalance</b> is linked to <b>Neuroleptic Palliation</b>."},
-  {"id": 22, "level": "med", "type": "mcq", "q": "Which deficiency pairs a vitamin with a mineral?", "options": ["B3 & C Deficiency.", "B6 & Zinc Deficiency.", "EFA Deficiency.", "Heavy Metal Toxicity."], "correct": 1, "hint": "B6 is the vitamin, zinc is the mineral.", "explain": "<b>B6 &amp; Zinc Deficiency</b> pairs vitamin B6 with the mineral zinc."},
-  {"id": 23, "level": "med", "type": "mcq", "q": "Which of the following is NOT listed among the imbalances in the book's figure?", "options": ["Hypoglycemia.", "High blood pressure.", "Thyroid & Adrenal Dysfunction.", "Heavy Metal Toxicity."], "correct": 1, "hint": "High blood pressure is not one of the ten boxes.", "explain": "<b>High blood pressure</b> is not in the figure. The ten imbalances are: B3 &amp; C, Heavy Metal Toxicity, B6 &amp; Zinc, EFA, decreased neurotransmitter, receptor imbalance, digestive dysfunction, hypoglycemia, undermethylation, and thyroid &amp; adrenal dysfunction."},
-  {"id": 24, "level": "med", "type": "tf", "q": "If the diet lacks amino acids, neurotransmitter production is not affected.", "correct": false, "hint": "The lecture says the opposite.", "explain": "FALSE — if the diet does not provide adequate amino acids, <b>sufficient neurotransmitters may not be produced</b>."},
-  {"id": 25, "level": "med", "type": "tf", "q": "Hypoglycemia is listed among the imbalances associated with Schizophrenia.", "correct": true, "hint": "It is one of the ten boxes.", "explain": "TRUE — <b>Hypoglycemia</b> (low blood sugar) is one of the imbalances in the figure."},
-  {"id": 26, "level": "med", "type": "mcq", "q": "The book's figure is titled “Nutrient and Physiological Imbalances associated with”:", "options": ["Depression.", "Schizophrenia.", "Anxiety.", "Bipolar disorder."], "correct": 1, "hint": "Read the figure's title.", "explain": "The figure is titled “Nutrient and Physiological Imbalances associated with <b>Schizophrenia</b>”."},
-  {"id": 27, "level": "med", "type": "mcq", "q": "In the figure, the symbol ↓ next to “Neurotransmitter” means:", "options": ["Increase.", "Decrease.", "No change.", "Fluctuation."], "correct": 1, "hint": "The down arrow means a drop.", "explain": "↓ means a <b>decrease</b> — a drop in neurotransmitters."},
-  {"id": 28, "level": "med", "type": "written", "q": "List the four feelings that may result from a deficiency in certain amino acids.", "model": "1) Depressed.\n2) Apathetic.\n3) Unmotivated.\n4) Unable to relax.", "hint": "Four feelings: sad, indifferent, no drive, cannot relax.", "explain": "The four feelings are: <b>depressed, apathetic, unmotivated and unable to relax</b>."},
-  {"id": 29, "level": "med", "type": "mcq", "q": "According to the figure, the drop in neurotransmitters may be:", "options": ["The only cause of Schizophrenia.", "An end result rather than the causative factor.", "A sign of high blood pressure.", "Caused by too much protein."], "correct": 1, "hint": "The figure says “End Result versus Causative Factor”.", "explain": "The figure warns that the drop in neurotransmitters may be an <b>end result versus causative factor</b> — a result of the disorder, not necessarily its cause."},
-  {"id": 30, "level": "med", "type": "mcq", "q": "Which two vitamins are named together in one imbalance box?", "options": ["B1 and B2.", "B3 and C.", "A and D.", "B12 and E."], "correct": 1, "hint": "B3 plus C.", "explain": "<b>B3 &amp; C Deficiency</b> names vitamins B3 and C together."},
-  {"id": 31, "level": "hard", "type": "mcq", "q": "Which statement about essential amino acids is correct?", "options": ["They can be made in the body.", "They cannot be made in the body and must come from protein in the diet.", "They are not needed to make neurotransmitters.", "They convert directly into glucose."], "correct": 1, "hint": "Essential = the body cannot make them.", "explain": "<b>Essential amino acids</b> cannot be made in the body — they <b>must come from protein in the diet</b>."},
-  {"id": 32, "level": "hard", "type": "tf", "q": "Neurotransmitters are trying to maintain balance between ID and super ego by fulfilling its intermediary task.", "correct": false, "hint": "That is the Ego's job — a repeated exam trap.", "explain": "FALSE — this is a <b>repeated trap</b> in the diploma exams. Maintaining balance between the ID and the super ego is the function of the <b>Ego</b>, not of neurotransmitters. Neurotransmitters are the chemical messengers in the brain."},
-  {"id": 33, "level": "hard", "type": "mcq", "q": "“Trying to maintain balance between ID and super ego by fulfilling its intermediary task by protecting Id from the dangers of the external world” is the function of the:", "options": ["Neurotransmitters.", "Ego.", "Superego.", "ID."], "correct": 1, "hint": "The intermediary between ID and super ego is the Ego.", "explain": "The <b>Ego</b> tries to maintain balance between the ID and the super ego. This statement appears in the diploma exams as a matching item — and neurotransmitters are the wrong match."},
-  {"id": 34, "level": "hard", "type": "mcq", "q": "What does “End Result versus Causative Factor” warn about the low neurotransmitter level?", "options": ["It proves neurotransmitters cause Schizophrenia.", "It may be a result of the disorder, not its cause.", "It means the level is normal.", "It means vitamins are the only cause."], "correct": 1, "hint": "Result versus cause — do not confuse them.", "explain": "The warning is that a low neurotransmitter level may be an <b>end result</b> of Schizophrenia (or of the other imbalances) rather than the <b>cause</b> that produced it."},
-  {"id": 35, "level": "hard", "type": "mcq", "q": "Which pairing from the figure is correct?", "options": ["Undermethylation — Oxidative Stress.", "EFA Deficiency — Oxidative Stress.", "Digestive Dysfunction — Neuroleptic Palliation.", "Receptor Imbalance — Mal-absorption."], "correct": 1, "hint": "Match each box with its own subtitle.", "explain": "<b>EFA Deficiency — Oxidative Stress</b> is the correct pairing. Undermethylation pairs with neurotransmitter deficiency; digestive dysfunction with mal-absorption; receptor imbalance with neuroleptic palliation."},
-  {"id": 36, "level": "hard", "type": "mcq", "q": "Which pairing from the figure is WRONG?", "options": ["EFA Deficiency — Oxidative Stress.", "Digestive Dysfunction — Mal-absorption.", "Receptor Imbalance — Neuroleptic Palliation.", "Hypoglycemia — Heavy metal toxicity."], "correct": 3, "hint": "Hypoglycemia has nothing to do with heavy metals.", "explain": "<b>Hypoglycemia — Heavy metal toxicity</b> is wrong: hypoglycemia stands alone, and heavy metal toxicity is a separate box."},
-  {"id": 37, "level": "hard", "type": "mcq", "q": "How many imbalances does the book's figure list?", "options": ["Six.", "Eight.", "Ten.", "Twelve."], "correct": 2, "hint": "Count the boxes around Schizophrenia.", "explain": "The figure lists <b>ten</b> imbalances: B3 &amp; C, Heavy Metal Toxicity, B6 &amp; Zinc, EFA, decreased neurotransmitter, receptor imbalance, digestive dysfunction, hypoglycemia, undermethylation, and thyroid &amp; adrenal dysfunction."},
-  {"id": 38, "level": "hard", "type": "tf", "q": "The figure lists exactly ten nutrient and physiological imbalances associated with Schizophrenia.", "correct": true, "hint": "Count them: 10 boxes.", "explain": "TRUE — there are <b>ten</b> imbalances in the figure."},
-  {"id": 39, "level": "hard", "type": "mcq", "q": "“Neuroleptic Palliation” is linked in the figure to:", "options": ["Undermethylation.", "Receptor Imbalance.", "Hypoglycemia.", "EFA Deficiency."], "correct": 1, "hint": "Neuroleptic = antipsychotic; palliation sits with the receptors.", "explain": "<b>Neuroleptic Palliation</b> is linked to <b>Receptor Imbalance</b>."},
-  {"id": 40, "level": "hard", "type": "written", "q": "List five imbalances from the book's figure that are associated with Schizophrenia.", "model": "Any five of:\n1) B3 & C Deficiency.\n2) Heavy Metal Toxicity.\n3) B6 & Zinc Deficiency.\n4) EFA Deficiency (Oxidative Stress).\n5) Decreased Neurotransmitter (End Result versus Causative Factor).\n6) Receptor Imbalance (Neuroleptic Palliation).\n7) Digestive Dysfunction (Inadequate Nutrition, Mal-absorption, Food Allergy).\n8) Hypoglycemia.\n9) Undermethylation (Neurotransmitter Deficiency).\n10) Thyroid & Adrenal Dysfunction.", "hint": "Five of the ten boxes — name the imbalance and its subtitle where there is one.", "explain": "Any five of the <b>ten</b> imbalances in the figure are correct — for example B3 &amp; C Deficiency, Heavy Metal Toxicity, B6 &amp; Zinc Deficiency, EFA Deficiency (Oxidative Stress), and Hypoglycemia."}
+ {
+  "id": "T9-MCQ-Q10",
+  "level": "med",
+  "type": "mcq",
+  "q": "Undermethylation is linked in the book's figure to:",
+  "options": [
+   "Heavy metal toxicity.",
+   "Neurotransmitter deficiency.",
+   "High blood sugar.",
+   "Excess vitamin C."
+  ],
+  "correct": 1,
+  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "explain": "في شكل الكتاب، نقص الميثيل (Undermethylation) مرتبط بنقص النواقل العصبية.",
+  "src": "Transferred from the memo — Topic 9 question page (Q10)"
+ },
+ {
+  "id": "T9-MCQ-Q11",
+  "level": "easy",
+  "type": "mcq",
+  "q": "Receptor imbalance is linked in the book's figure to:",
+  "options": [
+   "Neuroleptic palliation.",
+   "Food allergy.",
+   "Oxidative stress.",
+   "Mal-absorption."
+  ],
+  "correct": 0,
+  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "explain": "اختلال المستقبلات مرتبط في الشكل بتسكين/تخفيف الأعراض بالنيورولبتك (Neuroleptic palliation).",
+  "src": "Transferred from the memo — Topic 9 question page (Q11)"
+ },
+ {
+  "id": "T9-MCQ-Q12",
+  "level": "hard",
+  "type": "mcq",
+  "q": "Which of the following is listed among the imbalances associated with Schizophrenia in the book's figure?",
+  "options": [
+   "B3 & C Deficiency.",
+   "High blood pressure.",
+   "Excess sleep.",
+   "High protein intake."
+  ],
+  "correct": 0,
+  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "explain": "نقص B3 وC من الاختلالات المذكورة في الشكل.",
+  "src": "Transferred from the memo — Topic 9 question page (Q12)"
+ },
+ {
+  "id": "T9-MCQ-Q13",
+  "level": "med",
+  "type": "mcq",
+  "q": "Which vitamin deficiency is listed among the imbalances associated with Schizophrenia?",
+  "options": [
+   "B3 & C Deficiency.",
+   "Vitamin D excess.",
+   "Vitamin A excess.",
+   "Vitamin K Deficiency."
+  ],
+  "correct": 0,
+  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "explain": "نقص الفيتامينات المذكور هو B3 وC.",
+  "src": "Transferred from the memo — Topic 9 question page (Q13)"
+ },
+ {
+  "id": "T9-MCQ-Q14",
+  "level": "med",
+  "type": "mcq",
+  "q": "Which glands are mentioned in the imbalances figure?",
+  "options": [
+   "Thyroid & Adrenal.",
+   "Pituitary & Pineal.",
+   "Pancreas & Liver.",
+   "Kidney & Spleen."
+  ],
+  "correct": 0,
+  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "explain": "الغدد المذكورة: الدرقية والكظرية (Thyroid & Adrenal).",
+  "src": "Transferred from the memo — Topic 9 question page (Q14)"
+ },
+ {
+  "id": "T9-MCQ-Q15",
+  "level": "easy",
+  "type": "mcq",
+  "q": "Which deficiency pairs a vitamin with a mineral?",
+  "options": [
+   "B3 & C Deficiency.",
+   "B6 & Zinc Deficiency.",
+   "EFA Deficiency.",
+   "Heavy Metal Toxicity."
+  ],
+  "correct": 1,
+  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "explain": "B6 مع الزنك: فيتامين مع معدن.",
+  "src": "Transferred from the memo — Topic 9 question page (Q15)"
+ },
+ {
+  "id": "T9-MCQ-Q16",
+  "level": "hard",
+  "type": "mcq",
+  "q": "The book's figure is titled “Nutrient and Physiological Imbalances associated with”:",
+  "options": [
+   "Depression.",
+   "Schizophrenia.",
+   "Anxiety.",
+   "Bipolar disorder."
+  ],
+  "correct": 1,
+  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "explain": "عنوان الشكل: اختلالات التغذية والفسيولوجيا المرتبطة بالفصام.",
+  "src": "Transferred from the memo — Topic 9 question page (Q16)"
+ },
+ {
+  "id": "T9-MCQ-Q17",
+  "level": "med",
+  "type": "mcq",
+  "q": "In the figure, the symbol ↓ next to “Neurotransmitter” means:",
+  "options": [
+   "Increase.",
+   "Decrease.",
+   "No change.",
+   "Fluctuation."
+  ],
+  "correct": 1,
+  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "explain": "السهم النازل ↓ يعني نقص/انخفاض.",
+  "src": "Transferred from the memo — Topic 9 question page (Q17)"
+ },
+ {
+  "id": "T9-MCQ-Q18",
+  "level": "med",
+  "type": "mcq",
+  "q": "How many imbalances does the book's figure list?",
+  "options": [
+   "Six.",
+   "Eight.",
+   "Ten.",
+   "Twelve."
+  ],
+  "correct": 2,
+  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "explain": "الشكل بيعدد عشرة اختلالات.",
+  "src": "Transferred from the memo — Topic 9 question page (Q18)"
+ },
+ {
+  "id": "T9-MCQ-Q19",
+  "level": "easy",
+  "type": "mcq",
+  "q": "“Trying to maintain balance between ID and super ego by fulfilling its intermediary task by protecting Id from the dangers of the external world” is the function of the:",
+  "options": [
+   "Neurotransmitters.",
+   "Ego.",
+   "Superego.",
+   "ID."
+  ],
+  "correct": 1,
+  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "explain": "اللي بيحافظ على التوازن بين الـID والـSuperego هو الـEgo.",
+  "src": "Transferred from the memo — Topic 9 question page (Q19)"
+ },
+ {
+  "id": "T9-TF-Q22",
+  "level": "hard",
+  "type": "tf",
+  "q": "Essential amino acids are derived from protein in the diet. a) True b) False",
+  "correct": true,
+  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "explain": "صح — الأحماض الأمينية الأساسية بتتاخد من بروتين الأكل.",
+  "src": "Transferred from the memo — Topic 9 question page (Q22)"
+ },
+ {
+  "id": "T9-TF-Q24",
+  "level": "med",
+  "type": "tf",
+  "q": "A deficiency in certain amino acids may leave someone unable to relax. a) True b) False",
+  "correct": true,
+  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "explain": "صح — نقص أحماض أمينية معينة ممكن يخلي الشخص مش قادر يسترخي.",
+  "src": "Transferred from the memo — Topic 9 question page (Q24)"
+ },
+ {
+  "id": "T9-TF-Q25",
+  "level": "med",
+  "type": "tf",
+  "q": "Neurotransmitters are trying to maintain balance between ID and super ego by fulfilling its intermediary task. a) True b) False",
+  "correct": false,
+  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "explain": "غلط — دي وظيفة الـEgo، مش النواقل العصبية.",
+  "src": "Transferred from the memo — Topic 9 question page (Q25)"
+ },
+ {
+  "id": "T9-TF-Q26",
+  "level": "easy",
+  "type": "tf",
+  "q": "Hypoglycemia is listed among the imbalances associated with Schizophrenia in the book's figure. a) True b) False",
+  "correct": true,
+  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "explain": "صح — نقص سكر الدم (Hypoglycemia) من الاختلالات العشرة.",
+  "src": "Transferred from the memo — Topic 9 question page (Q26)"
+ },
+ {
+  "id": "L-T9-WRITTEN-Q28",
+  "level": "hard",
+  "type": "written",
+  "q": "What are essential amino acids?",
+  "model": "Essential amino acids are amino acids that cannot be made in the body and need to be derived from protein in the diet.",
+  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "explain": "Essential amino acids are amino acids that cannot be made in the body and need to be derived from protein in the diet.",
+  "src": "Transferred from the memo — Topic 9 question page (Q28)"
+ },
+ {
+  "id": "L-T9-WRITTEN-Q30",
+  "level": "med",
+  "type": "written",
+  "q": "List the four feelings that may result from a deficiency in certain amino acids.",
+  "model": "Depressed — apathetic — unmotivated — unable to relax.",
+  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "explain": "Depressed — apathetic — unmotivated — unable to relax.",
+  "src": "Transferred from the memo — Topic 9 question page (Q30)"
+ },
+ {
+  "id": "L-T9-WRITTEN-Q31",
+  "level": "med",
+  "type": "written",
+  "q": "List five imbalances from the book's figure that are associated with Schizophrenia.",
+  "model": "Any five of: B3 & C Deficiency; Heavy Metal Toxicity; B6 & Zinc Deficiency; EFA Deficiency — Oxidative Stress; ↓ Neurotransmitter — End Result versus Causative Factor; Receptor Imbalance — Neuroleptic Palliation; Digestive Dysfunction — Inadequate Nutrition, Mal-absorption, Food Allergy; Hypoglycemia; Undermethylation — Neurotransmitter Deficiency; Thyroid & Adrenal Dysfunction.",
+  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "explain": "Any five of: B3 & C Deficiency; Heavy Metal Toxicity; B6 & Zinc Deficiency; EFA Deficiency — Oxidative Stress; ↓ Neurotransmitter — End Result versus Causative Factor; Receptor Imbalance — Neuroleptic Palliation; Digestive Dysfunction — Inadequate Nutrition, Mal-absorption, Food Allergy; Hypoglycemia; Undermethylation — Neurotransmitter Deficiency; Thyroid & Adrenal Dysfunction.",
+  "src": "Transferred from the memo — Topic 9 question page (Q31)"
+ },
+ {
+  "id": "L-T9-WRITTEN-Q32",
+  "level": "easy",
+  "type": "written",
+  "q": "In the book's figure, the drop in neurotransmitters is described as an 'End Result versus Causative Factor'. Explain what this means.",
+  "model": "The figure warns that a drop in neurotransmitters may be an end result of the imbalances rather than the causative factor — so the decreased neurotransmitter level is shown as a result, not necessarily the original cause.",
+  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "explain": "The figure warns that a drop in neurotransmitters may be an end result of the imbalances rather than the causative factor — so the decreased neurotransmitter level is shown as a result, not necessarily the original cause.",
+  "src": "Transferred from the memo — Topic 9 question page (Q32)"
+ },
+ {
+  "id": "T9-GEN-01",
+  "level": "easy",
+  "type": "mcq",
+  "q": "Neurotransmitters are described in the memo as:",
+  "options": [
+   "The messengers in the brain",
+   "Hormones of the thyroid gland",
+   "Enzymes that digest protein",
+   "White blood cells"
+  ],
+  "correct": 0,
+  "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
+  "explain": "النواقل العصبية هي الرسل في المخ.",
+  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+ },
+ {
+  "id": "T9-GEN-02",
+  "level": "easy",
+  "type": "mcq",
+  "q": "Some amino acids can be made in the body, while others:",
+  "options": [
+   "Come only from vitamins",
+   "Need to be derived from protein in the diet and are called essential amino acids",
+   "Are made from glucose",
+   "Are not needed at all"
+  ],
+  "correct": 1,
+  "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
+  "explain": "بعض الأحماض بتتصنع في الجسم، والأساسية لازم تيجي من بروتين الأكل.",
+  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+ },
+ {
+  "id": "T9-GEN-03",
+  "level": "easy",
+  "type": "mcq",
+  "q": "Why are some amino acids called 'essential'?",
+  "options": [
+   "Because they convert into glucose",
+   "Because the body makes extra amounts",
+   "Because they need to be derived from protein in the diet",
+   "Because they are vitamins"
+  ],
+  "correct": 2,
+  "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
+  "explain": "اتسمت أساسية لأنها لازم تيجي من بروتين الأكل.",
+  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+ },
+ {
+  "id": "T9-GEN-04",
+  "level": "easy",
+  "type": "mcq",
+  "q": "Some amino acids convert directly into:",
+  "options": [
+   "Glucose",
+   "Hormones",
+   "Red blood cells",
+   "Neurotransmitters"
+  ],
+  "correct": 3,
+  "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
+  "explain": "بعض الأحماض الأمينية بتتحول مباشرة لنواقل عصبية.",
+  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+ },
+ {
+  "id": "T9-GEN-05",
+  "level": "easy",
+  "type": "mcq",
+  "q": "If the diet does not provide adequate amounts of amino acids:",
+  "options": [
+   "Sufficient neurotransmitters may not be produced",
+   "More neurotransmitters are produced",
+   "Neurons work better",
+   "Nothing changes"
+  ],
+  "correct": 0,
+  "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
+  "explain": "لو الأكل ناقص أحماض أمينية، ممكن ما تتصنعش نواقل كافية.",
+  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+ },
+ {
+  "id": "T9-GEN-06",
+  "level": "med",
+  "type": "mcq",
+  "q": "Insufficient neurotransmitter production may create:",
+  "options": [
+   "Stronger bones",
+   "Problematic communication between neurons",
+   "Faster digestion",
+   "Better eyesight"
+  ],
+  "correct": 1,
+  "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
+  "explain": "نقص إنتاج النواقل ممكن يعمل مشاكل في التواصل بين الخلايا العصبية.",
+  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+ },
+ {
+  "id": "T9-GEN-07",
+  "level": "med",
+  "type": "mcq",
+  "q": "A deficiency in certain amino acids may leave someone feeling:",
+  "options": [
+   "Energetic and highly motivated",
+   "Cheerful and fully relaxed",
+   "Depressed, apathetic, unmotivated and unable to relax",
+   "Hungry all the time"
+  ],
+  "correct": 2,
+  "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
+  "explain": "النقص ممكن يسبب اكتئاب ولامبالاة وضعف دافع وعدم استرخاء.",
+  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+ },
+ {
+  "id": "T9-GEN-08",
+  "level": "med",
+  "type": "mcq",
+  "q": "Which of the following is one of the four feelings linked to amino acid deficiency?",
+  "options": [
+   "Elated",
+   "Grandiosity",
+   "Euphoric",
+   "Apathetic"
+  ],
+  "correct": 3,
+  "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
+  "explain": "اللامبالاة واحدة من الأربع مشاعر.",
+  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+ },
+ {
+  "id": "T9-GEN-09",
+  "level": "easy",
+  "type": "mcq",
+  "q": "The book's figure lists imbalances associated with:",
+  "options": [
+   "Schizophrenia",
+   "Depression",
+   "Anxiety",
+   "Bipolar disorder"
+  ],
+  "correct": 0,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "الشكل عن الاختلالات المرتبطة بالفصام.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-10",
+  "level": "easy",
+  "type": "mcq",
+  "q": "The total number of imbalances in the book's figure is:",
+  "options": [
+   "Six",
+   "Ten",
+   "Eight",
+   "Twelve"
+  ],
+  "correct": 1,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "عشرة اختلالات.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-11",
+  "level": "med",
+  "type": "mcq",
+  "q": "Which toxicity is listed among the ten imbalances?",
+  "options": [
+   "High blood pressure",
+   "Excess sleep",
+   "Heavy Metal Toxicity",
+   "High protein intake"
+  ],
+  "correct": 2,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "تسمم المعادن الثقيلة من العشرة.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-12",
+  "level": "med",
+  "type": "mcq",
+  "q": "Which blood-sugar imbalance is listed among the ten?",
+  "options": [
+   "Hyperglycemia only",
+   "Vitamin D excess",
+   "Dehydration",
+   "Hypoglycemia"
+  ],
+  "correct": 3,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "نقص سكر الدم من العشرة.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-13",
+  "level": "hard",
+  "type": "mcq",
+  "q": "Which of the following is NOT listed in the figure?",
+  "options": [
+   "Vitamin K Deficiency",
+   "B3 & C Deficiency",
+   "B6 & Zinc Deficiency",
+   "EFA Deficiency"
+  ],
+  "correct": 0,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "نقص فيتامين K مش في القائمة؛ الباقي موجود.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-14",
+  "level": "med",
+  "type": "mcq",
+  "q": "EFA Deficiency is linked in the figure to:",
+  "options": [
+   "Food allergy",
+   "Oxidative Stress",
+   "Neuroleptic palliation",
+   "Neurotransmitter deficiency"
+  ],
+  "correct": 1,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "نقص الأحماض الدهنية الأساسية مرتبط بالإجهاد التأكسدي.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-15",
+  "level": "med",
+  "type": "mcq",
+  "q": "Receptor Imbalance is linked in the figure to:",
+  "options": [
+   "Oxidative stress",
+   "Mal-absorption",
+   "Neuroleptic Palliation",
+   "High blood sugar"
+  ],
+  "correct": 2,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "اختلال المستقبلات مرتبط بالتسكين بالنيورولبتك.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-16",
+  "level": "med",
+  "type": "mcq",
+  "q": "Digestive Dysfunction in the figure involves:",
+  "options": [
+   "Heavy metal toxicity",
+   "Thyroid dysfunction",
+   "Low blood sugar",
+   "Inadequate nutrition, mal-absorption and food allergy"
+  ],
+  "correct": 3,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "اختلال الهضم: تغذية غير كافية وسوء امتصاص وحساسية أكل.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-17",
+  "level": "med",
+  "type": "mcq",
+  "q": "Undermethylation is linked in the figure to:",
+  "options": [
+   "Neurotransmitter Deficiency",
+   "Oxidative stress",
+   "Food allergy",
+   "Excess vitamin C"
+  ],
+  "correct": 0,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "نقص الميثيل مرتبط بنقص النواقل العصبية.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-18",
+  "level": "easy",
+  "type": "mcq",
+  "q": "Which pair names the glands in the figure?",
+  "options": [
+   "Pituitary & Pineal",
+   "Thyroid & Adrenal",
+   "Pancreas & Liver",
+   "Kidney & Spleen"
+  ],
+  "correct": 1,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "الغدة الدرقية والكظرية.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-19",
+  "level": "med",
+  "type": "mcq",
+  "q": "Which deficiency pairs two vitamins?",
+  "options": [
+   "B6 & Zinc Deficiency",
+   "EFA Deficiency",
+   "B3 & C Deficiency",
+   "Heavy Metal Toxicity"
+  ],
+  "correct": 2,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "B3 وC فيتامينين.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-20",
+  "level": "med",
+  "type": "mcq",
+  "q": "In the figure, the deficiency pairing a vitamin with a mineral is:",
+  "options": [
+   "B3 & C Deficiency",
+   "EFA Deficiency",
+   "Digestive Dysfunction",
+   "B6 & Zinc Deficiency"
+  ],
+  "correct": 3,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "B6 فيتامين والزنك معدن.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-21",
+  "level": "hard",
+  "type": "mcq",
+  "q": "In the figure, '↓ Neurotransmitter' is described as:",
+  "options": [
+   "End Result versus Causative Factor",
+   "The only proven cause",
+   "Unrelated to schizophrenia",
+   "An increase in neurotransmitters"
+  ],
+  "correct": 0,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "انخفاض النواقل موصوف كنتيجة نهائية مقابل عامل مسبب.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-22",
+  "level": "hard",
+  "type": "mcq",
+  "q": "The figure itself warns that a drop in neurotransmitters may be:",
+  "options": [
+   "Always the original cause",
+   "An end result rather than the causative factor",
+   "Unimportant",
+   "An increase"
+  ],
+  "correct": 1,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "الشكل بيحذر إن الانخفاض ممكن يكون نتيجة نهائية مش السبب.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-23",
+  "level": "med",
+  "type": "mcq",
+  "q": "Which imbalance involves food allergy?",
+  "options": [
+   "Undermethylation",
+   "Receptor Imbalance",
+   "Digestive Dysfunction",
+   "Hypoglycemia"
+  ],
+  "correct": 2,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "حساسية الأكل ضمن اختلال الهضم.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-24",
+  "level": "med",
+  "type": "mcq",
+  "q": "Which imbalance involves mal-absorption?",
+  "options": [
+   "EFA Deficiency",
+   "Thyroid & Adrenal Dysfunction",
+   "Heavy Metal Toxicity",
+   "Digestive Dysfunction"
+  ],
+  "correct": 3,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "سوء الامتصاص ضمن اختلال الهضم.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-25",
+  "level": "hard",
+  "type": "mcq",
+  "q": "High blood pressure is NOT listed because the figure instead includes:",
+  "options": [
+   "Hypoglycemia, Undermethylation and Heavy Metal Toxicity",
+   "High blood pressure, excess sleep and high protein intake",
+   "Vitamin K deficiency only",
+   "Dehydration only"
+  ],
+  "correct": 0,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "ارتفاع ضغط الدم مش في القائمة؛ الصح مجموعة من العشرة.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-26",
+  "level": "hard",
+  "type": "mcq",
+  "q": "Excess sleep is NOT listed because the figure instead includes:",
+  "options": [
+   "Excess sleep, high blood pressure and vitamin D excess",
+   "Receptor Imbalance, Digestive Dysfunction and Thyroid & Adrenal Dysfunction",
+   "Vitamin A excess only",
+   "High protein intake only"
+  ],
+  "correct": 1,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "النوم الزايد مش في القائمة؛ الصح مجموعة من العشرة.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-27",
+  "level": "easy",
+  "type": "mcq",
+  "q": "The symbol ↓ next to 'Neurotransmitter' means the level is:",
+  "options": [
+   "Increased",
+   "Unchanged",
+   "Decreased",
+   "Fluctuating"
+  ],
+  "correct": 2,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "السهم النازل يعني انخفاض.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-28",
+  "level": "hard",
+  "type": "mcq",
+  "q": "Maintaining balance between ID and super ego is the function of the:",
+  "options": [
+   "Neurotransmitters",
+   "Superego",
+   "ID",
+   "Ego"
+  ],
+  "correct": 3,
+  "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
+  "explain": "دي وظيفة الـEgo، وده فخ متكرر.",
+  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+ },
+ {
+  "id": "T9-GEN-29",
+  "level": "easy",
+  "type": "mcq",
+  "q": "Neurotransmitters are made from:",
+  "options": [
+   "Amino acids",
+   "Fatty acids",
+   "Glucose",
+   "Vitamins only"
+  ],
+  "correct": 0,
+  "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
+  "explain": "النواقل بتتصنع من الأحماض الأمينية.",
+  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+ },
+ {
+  "id": "T9-GEN-30",
+  "level": "easy",
+  "type": "mcq",
+  "q": "Essential amino acids are derived from:",
+  "options": [
+   "Fat in the diet",
+   "Protein in the diet",
+   "Glucose in the diet",
+   "The thyroid gland"
+  ],
+  "correct": 1,
+  "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
+  "explain": "من بروتين الأكل.",
+  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+ },
+ {
+  "id": "T9-GEN-31",
+  "level": "med",
+  "type": "mcq",
+  "q": "Which feeling is NOT listed for amino acid deficiency?",
+  "options": [
+   "Depressed",
+   "Apathetic",
+   "Elated",
+   "Unmotivated"
+  ],
+  "correct": 2,
+  "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
+  "explain": "النشوة مش من الأربع مشاعر.",
+  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+ },
+ {
+  "id": "T9-GEN-32",
+  "level": "med",
+  "type": "mcq",
+  "q": "Each imbalance in the figure points toward:",
+  "options": [
+   "Depression",
+   "Anxiety",
+   "Dementia",
+   "Schizophrenia"
+  ],
+  "correct": 3,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "كل اختلال بيشير للفصام في الشكل.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-33",
+  "level": "easy",
+  "type": "mcq",
+  "q": "Which item in the figure is a toxicity?",
+  "options": [
+   "Heavy Metal Toxicity",
+   "Hypoglycemia",
+   "Undermethylation",
+   "Digestive Dysfunction"
+  ],
+  "correct": 0,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "تسمم المعادن الثقيلة.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-34",
+  "level": "med",
+  "type": "mcq",
+  "q": "Which item in the figure names a dysfunction of glands?",
+  "options": [
+   "Digestive Dysfunction",
+   "Thyroid & Adrenal Dysfunction",
+   "Receptor Imbalance",
+   "EFA Deficiency"
+  ],
+  "correct": 1,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "اختلال الغدة الدرقية والكظرية.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-35",
+  "level": "easy",
+  "type": "tf",
+  "q": "Neurotransmitters are the messengers in the brain.",
+  "correct": true,
+  "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
+  "explain": "صح — ده تعريفهم في المذكرة.",
+  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+ },
+ {
+  "id": "T9-GEN-36",
+  "level": "easy",
+  "type": "tf",
+  "q": "All amino acids can be made in the body.",
+  "correct": false,
+  "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
+  "explain": "غلط — الأساسية لازم تيجي من بروتين الأكل.",
+  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+ },
+ {
+  "id": "T9-GEN-37",
+  "level": "easy",
+  "type": "tf",
+  "q": "Essential amino acids need to be derived from protein in the diet.",
+  "correct": true,
+  "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
+  "explain": "صح — ده سبب تسميتها أساسية.",
+  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+ },
+ {
+  "id": "T9-GEN-38",
+  "level": "med",
+  "type": "tf",
+  "q": "If the diet lacks amino acids, neurotransmitter production is not affected.",
+  "correct": false,
+  "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
+  "explain": "غلط — ممكن ما تتصنعش نواقل كافية.",
+  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+ },
+ {
+  "id": "T9-GEN-39",
+  "level": "med",
+  "type": "tf",
+  "q": "Insufficient neurotransmitter production may create problematic communication between neurons.",
+  "correct": true,
+  "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
+  "explain": "صح — التواصل بين الخلايا ممكن يتأثر.",
+  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+ },
+ {
+  "id": "T9-GEN-40",
+  "level": "easy",
+  "type": "tf",
+  "q": "A deficiency in certain amino acids may leave someone unable to relax.",
+  "correct": true,
+  "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
+  "explain": "صح — عدم القدرة على الاسترخاء من الأربع مشاعر.",
+  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+ },
+ {
+  "id": "T9-GEN-41",
+  "level": "easy",
+  "type": "tf",
+  "q": "The book's figure lists eight imbalances.",
+  "correct": false,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "غلط — عشرة اختلالات.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-42",
+  "level": "easy",
+  "type": "tf",
+  "q": "Hypoglycemia is one of the imbalances in the figure.",
+  "correct": true,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "صح — نقص سكر الدم من العشرة.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-43",
+  "level": "med",
+  "type": "tf",
+  "q": "EFA Deficiency is linked to oxidative stress in the figure.",
+  "correct": true,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "صح — الربط مذكور في الشكل.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-44",
+  "level": "hard",
+  "type": "tf",
+  "q": "Receptor Imbalance is linked to food allergy in the figure.",
+  "correct": false,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "غلط — مرتبط بالتسكين بالنيورولبتك؛ حساسية الأكل مع اختلال الهضم.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-45",
+  "level": "hard",
+  "type": "tf",
+  "q": "A drop in neurotransmitters is always the causative factor, according to the figure.",
+  "correct": false,
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "غلط — الشكل بيقول ممكن يكون نتيجة نهائية مش السبب.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-GEN-46",
+  "level": "hard",
+  "type": "tf",
+  "q": "Neurotransmitters maintain the balance between ID and super ego.",
+  "correct": false,
+  "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
+  "explain": "غلط — دي وظيفة الـEgo.",
+  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+ },
+ {
+  "id": "L-T9-GEN-47",
+  "level": "hard",
+  "type": "written",
+  "q": "List the ten nutrient and physiological imbalances associated with Schizophrenia in the book's figure.",
+  "model": "B3 & C Deficiency — Heavy Metal Toxicity — B6 & Zinc Deficiency — EFA Deficiency (Oxidative Stress) — ↓ Neurotransmitter (End Result versus Causative Factor) — Receptor Imbalance (Neuroleptic Palliation) — Digestive Dysfunction (Inadequate Nutrition, Mal-absorption, Food Allergy) — Hypoglycemia — Undermethylation (Neurotransmitter Deficiency) — Thyroid & Adrenal Dysfunction.",
+  "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
+  "explain": "B3 & C Deficiency — Heavy Metal Toxicity — B6 & Zinc Deficiency — EFA Deficiency (Oxidative Stress) — ↓ Neurotransmitter (End Result versus Causative Factor) — Receptor Imbalance (Neuroleptic Palliation) — Digestive Dysfunction (Inadequate Nutrition, Mal-absorption, Food Allergy) — Hypoglycemia — Undermethylation (Neurotransmitter Deficiency) — Thyroid & Adrenal Dysfunction.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ }
 ];
-</script>
+const AM_MCQ = [];
+const AM_QA = [
+ {
+  "id": "T9-CARD-01",
+  "q": "What are neurotransmitters?",
+  "a": "The messengers in the brain, made from amino acids. — الرسل في المخ، وبتتصنع من الأحماض الأمينية.",
+  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+ },
+ {
+  "id": "T9-CARD-02",
+  "q": "What are essential amino acids?",
+  "a": "Amino acids that need to be derived from protein in the diet. — لازم تيجي من بروتين الأكل.",
+  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+ },
+ {
+  "id": "T9-CARD-03",
+  "q": "What happens if the diet lacks amino acids?",
+  "a": "Sufficient neurotransmitters may not be produced, potentially creating problematic communication between neurons. — ممكن ما تتصنعش نواقل كافية.",
+  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+ },
+ {
+  "id": "T9-CARD-04",
+  "q": "Four feelings from amino acid deficiency?",
+  "a": "Depressed, apathetic, unmotivated and unable to relax. — اكتئاب، لامبالاة، ضعف دافع، عدم استرخاء.",
+  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+ },
+ {
+  "id": "T9-CARD-05",
+  "q": "⚠ Trap: Who balances ID and super ego?",
+  "a": "The Ego — not the neurotransmitters. Neurotransmitters are chemical messengers in the brain, a completely different role. — الـEgo مش النواقل.",
+  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+ },
+ {
+  "id": "T9-CARD-06",
+  "q": "How many imbalances are in the book's figure?",
+  "a": "Ten nutrient and physiological imbalances associated with Schizophrenia. — عشرة اختلالات مرتبطة بالفصام.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-CARD-07",
+  "q": "Imbalance 1: B3 & C…?",
+  "a": "B3 & C Deficiency. — نقص فيتامين B3 وC.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-CARD-08",
+  "q": "Imbalance 2: Heavy Metal…?",
+  "a": "Heavy Metal Toxicity. — تسمم المعادن الثقيلة.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-CARD-09",
+  "q": "Imbalance 3: B6 & Zinc…?",
+  "a": "B6 & Zinc Deficiency (a vitamin with a mineral). — نقص B6 والزنك.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-CARD-10",
+  "q": "Imbalance 4: EFA Deficiency is linked to…?",
+  "a": "Oxidative Stress. — الإجهاد التأكسدي.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-CARD-11",
+  "q": "Imbalance 5: ↓ Neurotransmitter means…?",
+  "a": "End Result versus Causative Factor — the drop may be an end result rather than the causative factor. — نتيجة نهائية مش بالضرورة السبب.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-CARD-12",
+  "q": "Imbalance 6: Receptor Imbalance is linked to…?",
+  "a": "Neuroleptic Palliation. — التسكين/التخفيف بالنيورولبتك.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-CARD-13",
+  "q": "Imbalance 7: Digestive Dysfunction involves…?",
+  "a": "Inadequate Nutrition, Mal-absorption, Food Allergy. — تغذية غير كافية وسوء امتصاص وحساسية أكل.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-CARD-14",
+  "q": "Imbalance 8: Hypo…?",
+  "a": "Hypoglycemia. — نقص سكر الدم.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-CARD-15",
+  "q": "Imbalance 9: Undermethylation is linked to…?",
+  "a": "Neurotransmitter Deficiency. — نقص النواقل العصبية.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-CARD-16",
+  "q": "Imbalance 10: Thyroid & Adrenal…?",
+  "a": "Thyroid & Adrenal Dysfunction. — اختلال الغدة الدرقية والكظرية.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-CARD-17",
+  "q": "Which deficiency pairs two vitamins?",
+  "a": "B3 & C Deficiency. — B3 وC.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-CARD-18",
+  "q": "Which deficiency pairs a vitamin with a mineral?",
+  "a": "B6 & Zinc Deficiency. — B6 مع الزنك.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-CARD-19",
+  "q": "What does the symbol ↓ mean in the figure?",
+  "a": "Decrease (a drop in neurotransmitters). — انخفاض.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-CARD-20",
+  "q": "Some amino acids convert directly into…?",
+  "a": "Neurotransmitters. — نواقل عصبية مباشرة.",
+  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+ },
+ {
+  "id": "T9-CARD-21",
+  "q": "Where do essential amino acids come from?",
+  "a": "Protein in the diet. — من بروتين الأكل.",
+  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+ },
+ {
+  "id": "T9-CARD-22",
+  "q": "⚠ Trap: Is ↓ neurotransmitter the cause?",
+  "a": "The figure warns it may be an end result rather than the causative factor. — ممكن يكون نتيجة مش سبب.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-CARD-23",
+  "q": "Title of the book's figure?",
+  "a": "Nutrient and Physiological Imbalances associated with Schizophrenia. — اختلالات التغذية والفسيولوجيا المرتبطة بالفصام.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-CARD-24",
+  "q": "Which imbalance involves food allergy?",
+  "a": "Digestive Dysfunction. — اختلال الهضم.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ },
+ {
+  "id": "T9-CARD-25",
+  "q": "Which imbalance involves oxidative stress?",
+  "a": "EFA Deficiency. — نقص الأحماض الدهنية الأساسية.",
+  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+ }
+];
 
-<script>
+/* ================= shared helpers ================= */
+function $(id){ return document.getElementById(id); }
+function scrollTop(){ try{ window.scrollTo(0,0); }catch(e){} }
+function esc(s){ const d=document.createElement("div"); d.textContent=s; return d.innerHTML; }
+function srcTag(src, special){
+  return '<span class="srctag' + (special ? ' special' : '') + '">المصدر: ' + esc(src) + '</span>';
+}
+
+/* ================= screens ================= */
+const SCREENS = {'home':'screen-home','settings':'screen-settings','study':'screen-study',
+                 'summary':'screen-summary','quiz':'quiz','results':'results'};
+function showScreen(name){
+  Object.keys(SCREENS).forEach(k=>{
+    const el = $(SCREENS[k]);
+    if(!el) return;
+    const on = (k === name);
+    el.classList.toggle('active', on);
+    el.classList.toggle('hidden', !on);
+  });
+  if(name === 'home'){ const h = $('home'); if(h) h.classList.remove('hidden'); }
+  scrollTop();
+}
+
+/* ================= toast + rotating dhikr ================= */
+const DHIKR = ['سبحان الله وبحمده','سبحان الله العظيم','اللهم صل وسلم على سيدنا محمد'];
+let dhIdx = 0;
+setInterval(() => {
+  const el = $('dhikr');
+  if(!el) return;
+  el.classList.add('fade');
+  setTimeout(() => { dhIdx = (dhIdx+1) % DHIKR.length; el.textContent = DHIKR[dhIdx]; el.classList.remove('fade'); }, 450);
+}, 4000);
+let toastTimer = null;
+function toast(msg){
+  const t = $('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove('show'), 2200);
+}
+function ringSet(el, pct){
+  const C = 2 * Math.PI * 24;
+  el.style.strokeDasharray = C;
+  el.style.strokeDashoffset = C * (1 - pct/100);
+}
+function ringSetBig(el, r, pct){
+  const C = 2 * Math.PI * r;
+  el.style.strokeDasharray = C;
+  el.style.strokeDashoffset = C * (1 - pct/100);
+}
+function shuffle(a){
+  for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; }
+}
+
+/* ================= flashcard data (from QUESTIONS + AM arrays) ================= */
+const FC_KNOWN_KEY = 'onursing_psych_t9_fc_known_v1';
+const FC_MISSED_KEY = 'onursing_psych_t9_fc_missed_v1';
+let fcKnown = new Set(JSON.parse(localStorage.getItem(FC_KNOWN_KEY) || '[]'));
+let fcMissed = new Set(JSON.parse(localStorage.getItem(FC_MISSED_KEY) || '[]'));
+function saveFcKnown(){ try{ localStorage.setItem(FC_KNOWN_KEY, JSON.stringify([...fcKnown])); }catch(e){} }
+function saveFcMissed(){ try{ localStorage.setItem(FC_MISSED_KEY, JSON.stringify([...fcMissed])); }catch(e){} }
+
+/* Google Forms Rounds (owner order 2026-11-26): one flashcard group per
+   published Form round, extracted read-only from the live Forms
+   (Name field + page breaks skipped, Form order kept, no cross-round
+   dedup). Front: question + options; back: correct answer + the Form's
+   own feedback. src per card = its round label. */
+const ROUNDS_DATA = {"module":1,"groups":[]};
+const FC_SECTIONS = [
+  {name:"Define / Short notes", cards: QUESTIONS.filter(q=>q.type==="written" && q.id[0]==="D").map(q=>({id:q.id, q:q.q, qHtml:esc(q.q), aHtml:'<div class="ans-box"><div class="ans-label">✅ الإجابة النموذجية</div><p style="white-space:pre-line;">'+esc(q.model)+'</p></div>', sec:"Define / Short notes", src:q.src, special:false}))},
+  {name:"List / Enumerate", cards: QUESTIONS.filter(q=>q.type==="written" && q.id[0]==="L").map(q=>({id:q.id, q:q.q, qHtml:esc(q.q), aHtml:'<div class="ans-box"><div class="ans-label">✅ الإجابة النموذجية</div><p style="white-space:pre-line;">'+esc(q.model)+'</p></div>', sec:"List / Enumerate", src:q.src, special:false}))},
+  {name:"Flashcards", cards: AM_QA.map(item=>({id:item.id, q:item.q, qHtml:esc(item.q), aHtml:'<div class="ans-box"><div class="ans-label">✅ الإجابة</div><p style="white-space:pre-line;">'+esc(item.a)+'</p></div>', sec:"Flashcards", src:item.src, special:true}))},
+];;
+const allFcCards = [];
+FC_SECTIONS.forEach((sec, si) => sec.cards.forEach(c => allFcCards.push({...c, secIdx: si})));
+const fcCardById = Object.fromEntries(allFcCards.map(c => [c.id, c]));
+/* explicit FC-group map: the old secIdx-range rule (essay < N /
+   special >= N) broke when the Rounds groups were appended. */
+const ESSAY_GROUPS = [0, 1];
+const SPECIAL_GROUPS = [2];
+const ROUNDS_GROUPS = [];
+
+/* home sections (topic cards): 0 MCQ, 1 True/False, 2 Essay, 3 Special, 4 Google Forms Rounds */
+const HOME_SECTIONS = [
+  {name:"MCQ", meta:"اختيار من متعدد", count:44, kind:"scored", type:"mcq", cardId:"sec-mcq"},
+  {name:"True / False", meta:"صح وخطأ", count:16, kind:"scored", type:"tf", cardId:"sec-tf"},
+  {name:"Essay Flashcards", meta:"بطاقات مقالية", count:5, kind:"fc", group:"essay", cardId:"flashcards"},
+  {name:"Flashcards", meta:"25 بطاقة", count:25, kind:"fc", group:"special", cardId:"special"},
+];
+let selected = new Set(HOME_SECTIONS.map((_, i) => i));
+let fcQueue = [], fcIdx = 0, fcFlipped = false;
+let optScope = 'all', optShuffle = 'off';
+let requeueMode = 'none', requeueMins = 3;
+let endQueue = [], dueList = [], reviewIds = new Set();
+
+/* ================= scored-quiz globals (timer-snippet hooks — DO NOT rename) ================= */
 const LVL = {easy:"سهل", med:"متوسط", hard:"صعب"};
 const LVLCLS = {easy:"easy", med:"med", hard:"hard"};
 const KEY = "onursing_topic9_progress_v1";
@@ -202,17 +1993,108 @@ let queue = [], idx = 0, score = 0, answered = 0, results = [];
 let levelStats = {easy:{t:0,c:0}, med:{t:0,c:0}, hard:{t:0,c:0}};
 let locked = false;
 
-function $(id){ return document.getElementById(id); }
 function loadProg(){ try{ return JSON.parse(localStorage.getItem(KEY)) || {}; }catch(e){ return {}; } }
 function saveProg(p){ try{ localStorage.setItem(KEY, JSON.stringify(p)); }catch(e){} }
 
+/* ================= HOME ================= */
+function sectionStats(si){
+  const sec = HOME_SECTIONS[si];
+  if(sec.kind === "scored"){
+    const p = loadProg();
+    const done = p.done || {}, correct = p.correct || {};
+    const ids = QUESTIONS.filter(q=>q.type===sec.type).map(q=>q.id);
+    const a = ids.filter(id=>done[id]).length;
+    const c = ids.filter(id=>correct[id]).length;
+    return {total: ids.length, known: a, correct: c};
+  }
+  const groups = sec.group === "essay" ? ESSAY_GROUPS
+    : sec.group === "special" ? SPECIAL_GROUPS : ROUNDS_GROUPS;
+  const ids = allFcCards.filter(c=>groups.indexOf(c.secIdx) !== -1).map(c=>c.id);
+  const k = ids.filter(id=>fcKnown.has(id)).length;
+  return {total: ids.length, known: k};
+}
+function renderTopics(){
+  const list = $('topic-list');
+  list.innerHTML = '';
+  HOME_SECTIONS.forEach((sec, i) => {
+    const {total, known: k, correct} = sectionStats(i);
+    const pct = total ? Math.round(k/total*100) : 0;
+    const card = document.createElement('div');
+    card.className = 'topic-card' + (selected.has(i) ? ' checked' : '');
+    card.id = sec.cardId;
+    const meta = sec.kind === "scored"
+      ? (sec.meta + ' • ' + k + '/' + total + ' answered' + (correct ? ' • ' + correct + ' صح' : ''))
+      : (sec.meta + ' • ' + k + '/' + total + ' known');
+    card.innerHTML =
+      '<div class="topic-card-top">' +
+        '<div class="topic-check">' +
+          '<svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"><path d="M4 12l5 5L20 6"/></svg>' +
+        '</div>' +
+        '<div class="topic-progress-ring">' +
+          '<svg viewBox="0 0 30 30">' +
+            '<circle class="bg-ring" cx="15" cy="15" r="12"/>' +
+            '<circle class="fg-ring" cx="15" cy="15" r="12"/>' +
+          '</svg>' +
+          '<div class="pct">' + pct + '%</div>' +
+        '</div>' +
+      '</div>' +
+      '<div class="topic-info">' +
+        '<div class="t-name" dir="ltr" style="text-align:left">' + sec.name + '</div>' +
+        '<div class="t-meta">' + meta + '</div>' +
+      '</div>';
+    const fg = card.querySelector('.fg-ring');
+    const C = 2*Math.PI*12;
+    fg.style.strokeDasharray = C;
+    fg.style.strokeDashoffset = C*(1-pct/100);
+    card.addEventListener('click', () => {
+      selected.has(i) ? selected.delete(i) : selected.add(i);
+      renderTopics(); updateSelBar();
+    });
+    list.appendChild(card);
+  });
+}
+function updateSelBar(){
+  $('sel-count').textContent = selected.size + ' أقسام محددة';
+  $('btn-start').disabled = selected.size === 0;
+}
+function updateHomeStats(){
+  $('stat-total').textContent = QUESTIONS.filter(q=>q.type!=="written").length;
+  $('stat-topics').textContent = allFcCards.length;
+  $('stat-known').textContent = Math.round(fcKnown.size/allFcCards.length*100) + '%';
+  renderMissedBin();
+}
+function renderMissedBin(){
+  const arr = allFcCards.filter(c => fcMissed.has(c.id));
+  $('missed-count').textContent = arr.length + ' بطاقة مستنية مراجعة';
+  $('btn-review-missed').disabled = arr.length === 0;
+}
+$('btn-review-missed').addEventListener('click', () => {
+  fcQueue = allFcCards.filter(c => fcMissed.has(c.id));
+  if(!fcQueue.length) return;
+  fcIdx = 0; endQueue = []; dueList = []; reviewIds = new Set();
+  showScreen('study');
+  renderFcCard();
+  toast('مراجعة سريعة للبطاقات اللي مش عارفها ⚡');
+});
+$('btn-select-all').addEventListener('click', () => {
+  selected = selected.size === HOME_SECTIONS.length ? new Set() : new Set(HOME_SECTIONS.map((_,i)=>i));
+  renderTopics(); updateSelBar();
+});
+$('btn-reset-all').addEventListener('click', () => {
+  let ok = true;
+  if(typeof confirm === 'function') ok = confirm('متأكد عايز تمسح كل التقدم المحفوظ؟');
+  if(!ok) return;
+  fcKnown = new Set(); saveFcKnown(); fcMissed = new Set(); saveFcMissed();
+  try{ localStorage.removeItem(KEY); }catch(e){}
+  renderTopics(); updateHomeStats(); refreshHome();
+});
 function refreshHome(){
   const p = loadProg();
   const done = p.done || {}, correct = p.correct || {};
   const n = Object.keys(done).length;
   const c = Object.keys(correct).length;
-  $("home-stats").textContent = n ? ("تقدّمك: أجبت على " + n + " سؤال من 40 — إجابات صحيحة: " + c + (p.best!=null ? (" • أفضل نتيجة: " + p.best + "%") : "")) : "ابدأ من السهل وتدرّج — كل سؤال معه تلميح وشرح.";
-  $("btn-resume").classList.toggle("hidden", !n || n>=40);
+  $('home-stats').textContent = n ? ("تقدّمك: أجبت على " + n + " سؤال من 36 — إجابات صحيحة: " + c + (p.best!=null ? (" • أفضل نتيجة: " + p.best + "%") : "")) : "ابدأ من السهل وتدرّج — كل سؤال معه تلميح وشرح.";
+  $('btn-resume').classList.toggle('hidden', !n || n>=36);
 }
 document.querySelectorAll("#levels .lvl").forEach(b=>{
   b.addEventListener("click", ()=>{
@@ -220,15 +2102,228 @@ document.querySelectorAll("#levels .lvl").forEach(b=>{
     b.classList.add("on"); selectedLvl = b.dataset.lvl;
   });
 });
-$("btn-start").addEventListener("click", ()=>startQuiz(false));
-$("btn-resume").addEventListener("click", ()=>startQuiz(true));
+/* primary Start: scored sections -> timed quiz (full 36, timer rule);
+   flashcards only -> settings screen for the flip-card study flow */
+function onPrimaryStart(){
+  const scoredSel = selected.has(0) || selected.has(1);
+  const fcSel = selected.has(2) || selected.has(3) || selected.has(4);
+  if(scoredSel){ startQuiz(false); return; }
+  if(fcSel){ renderSettings(); showScreen('settings'); return; }
+}
+$('btn-start').addEventListener('click', onPrimaryStart);
+$('btn-resume').addEventListener('click', ()=>startQuiz(true));
 
+/* ================= SETTINGS (flashcard study) ================= */
+function fcSelectedGroups(){
+  const groups = [];
+  if(selected.has(2)) groups.push(0, 1);
+  if(selected.has(3)) groups.push(2);
+  if(selected.has(4)) groups.push(...ROUNDS_GROUPS);
+  return groups;
+}
+function queuePreview(){
+  let cards = [];
+  fcSelectedGroups().forEach(i => cards.push(...FC_SECTIONS[i].cards));
+  if(optScope === 'unknown') cards = cards.filter(c => !fcKnown.has(c.id));
+  return cards;
+}
+function renderSettings(){
+  const cards = [];
+  fcSelectedGroups().forEach(i => cards.push(...FC_SECTIONS[i].cards));
+  const k = cards.filter(c => fcKnown.has(c.id)).length;
+  const pct = cards.length ? Math.round(k/cards.length*100) : 0;
+  ringSet($('settings-ring'), pct);
+  $('settings-pct').textContent = pct + '%';
+  $('settings-progress-txt').textContent = k + ' من ' + cards.length + ' بطاقة معروفة';
+  updateQueueNote();
+}
+function updateQueueNote(){
+  const n = queuePreview().length;
+  $('queue-note').textContent = n ? ('عدد البطاقات في الجلسة: ' + n) : 'مفيش بطاقات — كل البطاقات المحددة معروفة ✓';
+  $('btn-start-study').disabled = n === 0;
+}
+document.querySelectorAll('.opt-btn').forEach(b => {
+  b.addEventListener('click', () => {
+    const g = b.dataset.group;
+    document.querySelectorAll('.opt-btn[data-group="' + g + '"]').forEach(x => x.classList.remove('active'));
+    b.classList.add('active');
+    if(g === 'scope') optScope = b.dataset.val;
+    if(g === 'shuffle') optShuffle = b.dataset.val;
+    if(g === 'requeue'){
+      requeueMode = b.dataset.val;
+      $('requeue-time-row').classList.toggle('disabled', requeueMode !== 'time');
+    }
+    updateQueueNote();
+  });
+});
+document.querySelectorAll('.time-chip').forEach(ch => {
+  ch.addEventListener('click', () => {
+    document.querySelectorAll('.time-chip').forEach(x => x.classList.remove('active'));
+    ch.classList.add('active');
+    requeueMins = parseInt(ch.dataset.mins, 10);
+  });
+});
+$('btn-back-home').addEventListener('click', () => { renderTopics(); updateHomeStats(); showScreen('home'); });
+$('btn-clear-selection-progress').addEventListener('click', () => {
+  fcSelectedGroups().forEach(i => FC_SECTIONS[i].cards.forEach(c => fcKnown.delete(c.id)));
+  saveFcKnown(); renderSettings(); renderTopics(); updateHomeStats();
+});
+$('btn-start-study').addEventListener('click', () => {
+  fcQueue = queuePreview();
+  if(optShuffle === 'on') shuffle(fcQueue);
+  fcIdx = 0; endQueue = []; dueList = []; reviewIds = new Set();
+  showScreen('study');
+  renderFcCard();
+});
+
+/* ================= STUDY (flip flashcards) ================= */
+function renderFcCard(){
+  const c = fcQueue[fcIdx];
+  if(!c){ showFcSummary(); return; }
+  fcFlipped = false;
+  $('flashcard').classList.remove('flipped');
+  $('mark-row').classList.add('hidden');
+  $('fc-qnum').textContent = c.id.toUpperCase();
+  $('fc-qtitle').innerHTML = c.qHtml;
+  $('fc-src').innerHTML = srcTag(c.src, c.special);
+  $('fc-answer').innerHTML = c.aHtml;
+  $('card-sec').textContent = c.sec;
+  $('card-ext').classList.add('hidden');
+  $('card-review').classList.toggle('hidden', !reviewIds.has(c.id));
+  $('card-known').classList.toggle('hidden', !fcKnown.has(c.id));
+  $('qcounter').textContent = (fcIdx+1) + ' / ' + fcQueue.length;
+  $('qbar-fill').style.width = (fcQueue.length ? (fcIdx/fcQueue.length*100) : 0) + '%';
+  $('btn-prev').disabled = fcIdx === 0;
+  $('fc-answer').scrollTop = 0;
+}
+$('flashcard').addEventListener('click', () => {
+  fcFlipped = !fcFlipped;
+  $('flashcard').classList.toggle('flipped', fcFlipped);
+  $('mark-row').classList.toggle('hidden', !fcFlipped);
+});
+$('btn-know').addEventListener('click', e => {
+  e.stopPropagation();
+  const id = fcQueue[fcIdx].id;
+  fcKnown.add(id); saveFcKnown();
+  fcMissed.delete(id); saveFcMissed();
+  dueList = dueList.filter(d => d.id !== id);
+  reviewIds.delete(id);
+  nextFcCard();
+});
+$('btn-dunno').addEventListener('click', e => {
+  e.stopPropagation();
+  const id = fcQueue[fcIdx].id;
+  fcKnown.delete(id); saveFcKnown();
+  fcMissed.add(id); saveFcMissed();
+  if(requeueMode === 'end'){
+    if(!endQueue.includes(id)) endQueue.push(id);
+  } else if(requeueMode === 'time'){
+    dueList = dueList.filter(d => d.id !== id);
+    dueList.push({id, due: Date.now() + requeueMins*60000});
+    toast('هترجعلك بعد ' + (requeueMins === 1 ? 'دقيقة' : requeueMins + ' دقايق') + ' ⏰');
+  }
+  nextFcCard();
+});
+function pumpDue(){
+  const now = Date.now();
+  const dueNow = dueList.filter(d => d.due <= now);
+  if(!dueNow.length) return;
+  dueList = dueList.filter(d => d.due > now);
+  const remaining = new Set(fcQueue.slice(fcIdx+1).map(c => c.id));
+  const insert = [];
+  dueNow.forEach(d => {
+    if(!remaining.has(d.id) && fcCardById[d.id]){
+      insert.push(fcCardById[d.id]); remaining.add(d.id); reviewIds.add(d.id);
+    }
+  });
+  if(insert.length) fcQueue = fcQueue.slice(0, fcIdx+1).concat(insert, fcQueue.slice(fcIdx+1));
+}
+function nextFcCard(){
+  pumpDue();
+  if(fcIdx < fcQueue.length - 1){ fcIdx++; renderFcCard(); }
+  else if(requeueMode === 'end' && endQueue.length){
+    fcQueue = endQueue.map(id => fcCardById[id]).filter(Boolean);
+    endQueue = [];
+    reviewIds = new Set(fcQueue.map(c => c.id));
+    fcIdx = 0;
+    toast('جولة مراجعة للبطاقات الغلط 🔁');
+    renderFcCard();
+  }
+  else {
+    $('qbar-fill').style.width = '100%';
+    setTimeout(showFcSummary, 350);
+  }
+}
+$('btn-next-card').addEventListener('click', nextFcCard);
+$('btn-prev').addEventListener('click', () => { if(fcIdx > 0){ fcIdx--; renderFcCard(); } });
+$('btn-shuffle').addEventListener('click', () => {
+  const rest = fcQueue.slice(fcIdx + 1);
+  shuffle(rest);
+  fcQueue = fcQueue.slice(0, fcIdx + 1).concat(rest);
+  renderFcCard();
+});
+$('btn-exit-study').addEventListener('click', () => {
+  renderTopics(); updateHomeStats(); showScreen('home');
+});
+document.addEventListener('keydown', e => {
+  if(!$('screen-study').classList.contains('active')) return;
+  if(e.code === 'Space'){ e.preventDefault(); $('flashcard').click(); }
+  if(e.code === 'ArrowLeft'){ $('btn-next-card').click(); }
+  if(e.code === 'ArrowRight'){ $('btn-prev').click(); }
+});
+
+/* ================= SUMMARY (flashcards) ================= */
+function showFcSummary(){
+  const k = fcQueue.filter(c => fcKnown.has(c.id)).length;
+  const total = fcQueue.length;
+  const pct = total ? Math.round(k/total*100) : 0;
+  ringSetBig($('results-ring'), 65, pct);
+  setTimeout(() => { $('results-pct').textContent = pct + '%'; }, 60);
+  $('results-known').textContent = k;
+  $('results-unknown').textContent = total - k;
+  $('results-total').textContent = total;
+  $('results-title').textContent = pct === 100 ? 'ممتاز! كلها معروفة 🎉' : pct >= 70 ? 'عاش! قربت تخلصها 💪' : 'خلصت الجلسة 🩺';
+  $('results-sub').textContent = pct === 100 ? 'مفيش حاجة تراجعها' : 'راجع البطاقات اللي لسه مش عارفها تحت';
+
+  const list = $('review-list');
+  list.innerHTML = '';
+  const unknown = fcQueue.filter(c => !fcKnown.has(c.id));
+  if(!unknown.length){
+    list.innerHTML = '<div class="empty-review">مفيش بطاقات محتاجة مراجعة — كله تمام ✓</div>';
+  } else {
+    unknown.forEach(c => {
+      const item = document.createElement('div');
+      item.className = 'review-item';
+      item.innerHTML = '<div class="rq">' + c.id.toUpperCase() + '. ' + c.qHtml + '</div>' +
+        '<div class="ra">' + c.aHtml + '</div>';
+      item.addEventListener('click', () => item.classList.toggle('open'));
+      list.appendChild(item);
+    });
+  }
+  renderTopics(); updateHomeStats();
+  showScreen('summary');
+}
+$('btn-retry-unknown').addEventListener('click', () => {
+  fcQueue = fcQueue.filter(c => !fcKnown.has(c.id));
+  if(!fcQueue.length){ showScreen('home'); return; }
+  if(optShuffle === 'on') shuffle(fcQueue);
+  fcIdx = 0;
+  showScreen('study');
+  renderFcCard();
+});
+$('btn-go-home-2').addEventListener('click', () => { renderTopics(); updateHomeStats(); showScreen('home'); });
+$('btn-summary-exit').addEventListener('click', () => { renderTopics(); updateHomeStats(); showScreen('home'); });
+
+/* ================= SCORED QUIZ (MCQ + True/False, flip-card design) ================= */
 function buildQueue(resume){
-  let pool = QUESTIONS.filter(q => selectedLvl==="all" || q.level===selectedLvl);
+  /* The timed attempt always runs the FULL 30 scored questions (timer rule);
+     the level filter only narrows practice, and the snippet forces 'all'
+     for a timed start anyway (v2 parity). */
+  let pool = QUESTIONS.filter(q => q.type!=="written" && (selectedLvl==="all" || q.level===selectedLvl));
   if(resume){
     const p = loadProg(); const done = p.done || {};
     pool = pool.filter(q => !done[q.id]);
-    if(!pool.length){ pool = QUESTIONS.filter(q => selectedLvl==="all" || q.level===selectedLvl); }
+    if(!pool.length){ pool = QUESTIONS.filter(q => q.type!=="written" && (selectedLvl==="all" || q.level===selectedLvl)); }
   }
   return pool.slice();
 }
@@ -236,17 +2331,21 @@ function startQuiz(resume){
   queue = buildQueue(resume); idx = 0; score = 0; answered = 0; results = [];
   levelStats = {easy:{t:0,c:0}, med:{t:0,c:0}, hard:{t:0,c:0}};
   queue.forEach(q=>{ if(q.type!=="written") levelStats[q.level].t++; });
-  $("home").classList.add("hidden"); $("results").classList.add("hidden"); $("quiz").classList.remove("hidden");
+  showScreen('quiz');
   renderQ();
 }
 function cur(){ return queue[idx]; }
 function renderQ(){
   const q = cur(); locked = false;
+  $("quiz-card").classList.remove("flipped");
   $("prog-fill").style.width = (idx/queue.length*100) + "%";
-  $("q-count").textContent = "سؤال " + (idx+1) + " من " + queue.length;
+  $("q-count").textContent = (idx+1) + " / " + queue.length;
   $("q-badge").innerHTML = '<span class="badge '+LVLCLS[q.level]+'">'+LVL[q.level]+'</span>';
   $("q-score").textContent = "صح: " + score + " / " + answered;
+  $("quiz-sec").textContent = q.type === "mcq" ? "MCQ" : "True / False";
+  $("quiz-qnum").textContent = q.id.toUpperCase();
   $("q-stem").innerHTML = q.q + (q.ar ? '<span class="ar-note">'+q.ar+'</span>' : "");
+  $("q-src").innerHTML = '<span class="srctag">المصدر: ' + esc(q.src || "Special Notes") + '</span>';
   $("q-hint").classList.remove("show"); $("q-hint").textContent = q.hint || "";
   $("btn-hint").style.display = q.hint ? "" : "none";
   const ex = $("q-explain"); ex.classList.remove("show","ok","no"); ex.innerHTML = "";
@@ -255,8 +2354,13 @@ function renderQ(){
   const body = $("q-body"); body.innerHTML = "";
   if(q.type === "mcq"){
     const box = document.createElement("div"); box.className = "opts";
-    q.options.forEach((op,i)=>{
-      const b = document.createElement("button"); b.className = "opt"; b.textContent = op;
+    /* owner order: shuffle options every round; "all of the above"-type
+       options stay last so their meaning survives the shuffle */
+    const order = q.options.map((op,i)=>i);
+    const pinned = order.filter(i=>/all (of )?the above|both a and b/i.test(q.options[i]));
+    const free = order.filter(i=>!pinned.includes(i)); shuffle(free);
+    free.concat(pinned).forEach(i=>{
+      const b = document.createElement("button"); b.className = "opt"; b.textContent = q.options[i];
       b.addEventListener("click", ()=>answerMcq(i, b)); box.appendChild(b);
     });
     body.appendChild(box);
@@ -267,20 +2371,17 @@ function renderQ(){
       b.addEventListener("click", ()=>answerTf(val, b)); box.appendChild(b);
     });
     body.appendChild(box);
-  } else if(q.type === "written"){
-    const ta = document.createElement("textarea"); ta.placeholder = "اكتب إجابتك هنا…";
-    body.appendChild(ta);
-    const b = document.createElement("button"); b.className = "btn"; b.textContent = "أظهر الإجابة النموذجية";
-    b.addEventListener("click", ()=>{
-      if(locked) return; locked = true;
-      mo.textContent = q.model; mo.classList.add("show");
-      ex.innerHTML = "<b>الشرح:</b> " + q.explain; ex.classList.add("show","ok");
-      b.disabled = true; showNav();
-    });
-    body.appendChild(b);
   }
 }
 $("btn-hint").addEventListener("click", ()=>{ $("q-hint").classList.toggle("show"); });
+/* tap the flipped card to flip back to the question */
+$("quiz-card").addEventListener("click", (e)=>{
+  /* an option tap bubbles up here — it must NOT flip the card back, or the
+     explanation would vanish the instant the student answers (bug found
+     by the fold-in harness 2026-11-23) */
+  if(e.target.closest(".opt")) return;
+  if($("quiz-card").classList.contains("flipped")) $("quiz-card").classList.remove("flipped");
+});
 function markProgress(id, ok){
   const p = loadProg(); p.done = p.done || {}; p.correct = p.correct || {};
   p.done[id] = true; if(ok) p.correct[id] = true; saveProg(p);
@@ -308,6 +2409,7 @@ function answerMcq(i, btn){
   ex.innerHTML = (ok ? "<b>✓ إجابة صحيحة.</b> " : "<b>✗ إجابة خاطئة.</b> الصح: <b>" + q.options[q.correct] + "</b><br>") + q.explain;
   ex.classList.add("show", ok ? "ok" : "no");
   finishAnswer(ok);
+  $("quiz-card").classList.add("flipped");
 }
 function answerTf(val, btn){
   if(locked) return; locked = true;
@@ -322,11 +2424,13 @@ function answerTf(val, btn){
   ex.innerHTML = (ok ? "<b>✓ إجابة صحيحة.</b> " : "<b>✗ إجابة خاطئة.</b> الصح: <b>" + (q.correct ? "True" : "False") + "</b><br>") + q.explain;
   ex.classList.add("show", ok ? "ok" : "no");
   finishAnswer(ok);
+  $("quiz-card").classList.add("flipped");
 }
 $("btn-next").addEventListener("click", ()=>{ idx++; renderQ(); });
 $("btn-finish").addEventListener("click", showResults);
+$("btn-quiz-exit").addEventListener("click", ()=>{ renderTopics(); updateHomeStats(); refreshHome(); showScreen('home'); });
 function showResults(){
-  $("quiz").classList.add("hidden"); $("results").classList.remove("hidden");
+  showScreen('results');
   const total = results.length || 1;
   const pct = Math.round(score/total*100);
   $("res-pct").textContent = pct + "%";
@@ -343,7 +2447,8 @@ function showResults(){
 }
 $("btn-retry").addEventListener("click", ()=>startQuiz(false));
 $("btn-home").addEventListener("click", ()=>{
-  $("results").classList.add("hidden"); $("home").classList.remove("hidden"); refreshHome();
+  renderTopics(); updateHomeStats(); refreshHome(); showScreen('home');
+});
 
 /* O.Nursing — QR-only protection: block copying, right-click, printing */
 document.addEventListener("contextmenu", function(e){ e.preventDefault(); });
@@ -353,8 +2458,9 @@ document.addEventListener("dragstart", function(e){ e.preventDefault(); });
 document.addEventListener("keydown", function(e){
   if((e.ctrlKey || e.metaKey) && ["c","x","u","s","p","a"].indexOf(e.key.toLowerCase()) !== -1){ e.preventDefault(); }
 });
-});
-refreshHome();
+
+/* ---------- INIT ---------- */
+renderTopics(); updateSelBar(); updateHomeStats(); refreshHome();
 </script>
 </body>
 </html>
