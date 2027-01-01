@@ -410,7 +410,17 @@ document.addEventListener('DOMContentLoaded',function(){
     b.classList.add('on'); document.getElementById('tq-custom').value=''; });});
 });
 </script>
-</head>
+<style>
+#flashcard .fc-front{padding:0;display:flex;justify-content:flex-start;align-items:stretch;text-align:left;background:#fff;border-radius:15px;overflow:auto}
+#flashcard #fc-qnum{margin:0;background:#682039;color:white;border-bottom:4px solid #c5a05c;direction:rtl;font:bold 17px Tahoma;padding:19px;text-align:right}
+#flashcard #fc-qtitle{font:bold 24px/1.45 Georgia;color:#292339;padding:32px 24px 10px;overflow-wrap:anywhere}
+#flashcard .tap-hint{align-self:flex-start;margin:14px 20px;background:#77253e;color:#fff;border:none;font:16px Tahoma;border-radius:9px;padding:12px 17px;cursor:pointer}
+#flashcard #fc-src{order:4;margin:8px 18px 18px;text-align:right}
+#flashcard .ans-box p,.written p{font:17px/1.65 Arial;white-space:pre-line}
+#flashcard .ans-box p[dir=rtl]{border-top:1px solid #d7b772;padding-top:10px;text-align:right}
+.written{margin:12px auto;padding:14px;background:#fffaf4;border:1px solid #dbc7ab;border-radius:12px;color:#422e36;max-width:960px}
+.written summary{cursor:pointer;color:#76213b;font:bold 16px/1.6 Arial}.written details{padding:12px;border-top:1px solid #dccca9}.written p{color:#302d34}
+</style></head>
 <body>
 
 <div class="bg-pulse">
@@ -452,7 +462,7 @@ document.addEventListener('DOMContentLoaded',function(){
   <!-- =============== HOME =============== -->
   <section id="screen-home" class="screen active">
     <div class="wrap">
-      <div id="home" class="home-layout">
+      <details class="written"><summary>إجابات المقالي في المذكرة ‌ · ‌ ص 67 ‌ · ‌ س١٣ وس١٤</summary><details dir="ltr"><summary>13. Define neurotransmitters and state what they are made from.</summary><p>Neurotransmitters are chemical messengers that transmit signals between nerve cells. Many are made from amino acids.</p><small>Memo pp. 63</small></details><details dir="ltr"><summary>14. Explain the link between diet and neurotransmitter production.</summary><p>Dietary protein supplies amino acids, including some that the body cannot make. Some amino acids serve as precursors for neurotransmitters.</p><small>Memo pp. 63</small></details></details><div id="home" class="home-layout">
       <aside class="tq-side" id="tq-side">
         <span class="sel-count" id="sel-count">4 أقسام محددة</span>
         <div class="tq-group"><div class="tq-label">نوع الاختبار</div>
@@ -638,10 +648,7 @@ document.addEventListener('DOMContentLoaded',function(){
             <div class="qnum" id="fc-qnum">Q1</div>
             <div class="qtitle" id="fc-qtitle">Question</div>
             <div class="fc-src" id="fc-src"></div>
-            <div class="tap-hint">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4v6h6M20 20v-6h-6"/><path d="M4 10a8 8 0 0114-5M20 14a8 8 0 01-14 5"/></svg>
-              دوس على الكارت عشان تشوف الإجابة
-            </div>
+            <button type="button" class="tap-hint">اعرض الإجابة</button>
           </div>
           <div class="fc-face fc-back" id="fc-answer"></div>
         </div>
@@ -832,9 +839,9 @@ const QUESTIONS = [
    "Excess vitamin C."
   ],
   "correct": 1,
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
-  "explain": "في شكل الكتاب، نقص الميثيل (Undermethylation) مرتبط بنقص النواقل العصبية.",
-  "src": "Transferred from the memo — Topic 9 question page (Q10)"
+  "hint": "Identify the concept being tested and compare each option with its definition. Memo p.64 | PDF p.65",
+  "explain": "Undermethylation — Neurotransmitter Deficiency (Memo p.64 | PDF p.65)",
+  "src": "Memo p.64 | PDF p.65"
  },
  {
   "id": "T9-MCQ-Q11",
@@ -848,9 +855,9 @@ const QUESTIONS = [
    "Mal-absorption."
   ],
   "correct": 0,
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
-  "explain": "اختلال المستقبلات مرتبط في الشكل بتسكين/تخفيف الأعراض بالنيورولبتك (Neuroleptic palliation).",
-  "src": "Transferred from the memo — Topic 9 question page (Q11)"
+  "hint": "Identify the concept being tested and compare each option with its definition. Memo p.64 | PDF p.65",
+  "explain": "Receptor Imbalance — Neuroleptic Palliation (Memo p.64 | PDF p.65)",
+  "src": "Memo p.64 | PDF p.65"
  },
  {
   "id": "T9-MCQ-Q12",
@@ -864,9 +871,9 @@ const QUESTIONS = [
    "High protein intake."
   ],
   "correct": 0,
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
-  "explain": "نقص B3 وC من الاختلالات المذكورة في الشكل.",
-  "src": "Transferred from the memo — Topic 9 question page (Q12)"
+  "hint": "Identify the concept being tested and compare each option with its definition. Memo p.63 | PDF p.64",
+  "explain": "B3 &amp; C Deficiency (Memo p.63 | PDF p.64)",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-MCQ-Q13",
@@ -880,9 +887,9 @@ const QUESTIONS = [
    "Vitamin K Deficiency."
   ],
   "correct": 0,
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
-  "explain": "نقص الفيتامينات المذكور هو B3 وC.",
-  "src": "Transferred from the memo — Topic 9 question page (Q13)"
+  "hint": "Identify the concept being tested and compare each option with its definition. Memo p.63 | PDF p.64",
+  "explain": "B3 &amp; C Deficiency (Memo p.63 | PDF p.64)",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-MCQ-Q14",
@@ -896,9 +903,9 @@ const QUESTIONS = [
    "Kidney & Spleen."
   ],
   "correct": 0,
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
-  "explain": "الغدد المذكورة: الدرقية والكظرية (Thyroid & Adrenal).",
-  "src": "Transferred from the memo — Topic 9 question page (Q14)"
+  "hint": "Identify the concept being tested and compare each option with its definition. Memo p.64 | PDF p.65",
+  "explain": "Thyroid &amp; Adrenal Dysfunction (Memo p.64 | PDF p.65)",
+  "src": "Memo p.64 | PDF p.65"
  },
  {
   "id": "T9-MCQ-Q15",
@@ -912,9 +919,9 @@ const QUESTIONS = [
    "Heavy Metal Toxicity."
   ],
   "correct": 1,
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
-  "explain": "B6 مع الزنك: فيتامين مع معدن.",
-  "src": "Transferred from the memo — Topic 9 question page (Q15)"
+  "hint": "Identify the concept being tested and compare each option with its definition. Memo p.64 | PDF p.65",
+  "explain": "B6 &amp; Zinc Deficiency (Memo p.64 | PDF p.65)",
+  "src": "Memo p.64 | PDF p.65"
  },
  {
   "id": "T9-MCQ-Q16",
@@ -928,9 +935,9 @@ const QUESTIONS = [
    "Bipolar disorder."
   ],
   "correct": 1,
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
-  "explain": "عنوان الشكل: اختلالات التغذية والفسيولوجيا المرتبطة بالفصام.",
-  "src": "Transferred from the memo — Topic 9 question page (Q16)"
+  "hint": "Identify the concept being tested and compare each option with its definition. Memo p.65 | PDF p.66",
+  "explain": "Nutrient and Physiological Imbalances associated with Schizophrenia (Book p. 49)  •  (Memo p.65 | PDF p.66)",
+  "src": "Memo p.65 | PDF p.66"
  },
  {
   "id": "T9-MCQ-Q17",
@@ -944,9 +951,9 @@ const QUESTIONS = [
    "Fluctuation."
   ],
   "correct": 1,
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "hint": "Identify the concept being tested and compare each option with its definition. Memo pp.63-66 | Topic 9",
   "explain": "السهم النازل ↓ يعني نقص/انخفاض.",
-  "src": "Transferred from the memo — Topic 9 question page (Q17)"
+  "src": "Memo pp.63-66 | Topic 9"
  },
  {
   "id": "T9-MCQ-Q18",
@@ -960,9 +967,9 @@ const QUESTIONS = [
    "Twelve."
   ],
   "correct": 2,
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "hint": "Identify the concept being tested and compare each option with its definition. Memo pp.63-66 | Topic 9",
   "explain": "الشكل بيعدد عشرة اختلالات.",
-  "src": "Transferred from the memo — Topic 9 question page (Q18)"
+  "src": "Memo pp.63-66 | Topic 9"
  },
  {
   "id": "T9-MCQ-Q19",
@@ -976,49 +983,49 @@ const QUESTIONS = [
    "ID."
   ],
   "correct": 1,
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "hint": "Identify the concept being tested and compare each option with its definition. Memo pp.63-66 | Topic 9",
   "explain": "اللي بيحافظ على التوازن بين الـID والـSuperego هو الـEgo.",
-  "src": "Transferred from the memo — Topic 9 question page (Q19)"
+  "src": "Memo pp.63-66 | Topic 9"
  },
  {
   "id": "T9-TF-Q22",
   "level": "hard",
   "type": "tf",
-  "q": "Essential amino acids are derived from protein in the diet. a) True b) False",
+  "q": "Essential amino acids are derived from protein in the diet.",
   "correct": true,
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
-  "explain": "صح — الأحماض الأمينية الأساسية بتتاخد من بروتين الأكل.",
-  "src": "Transferred from the memo — Topic 9 question page (Q22)"
+  "hint": "Compare the statement with the definition. Check the subject and any words that make it absolute. Memo p.63 | PDF p.64",
+  "explain": "Neurotransmitters (the messengers in the brain) are made from amino acids, some of which can be made in the body and some of which need to be derived from protein in the diet (therefore called essential amino acids). (Memo p.63 | PDF p.64)",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-TF-Q24",
   "level": "med",
   "type": "tf",
-  "q": "A deficiency in certain amino acids may leave someone unable to relax. a) True b) False",
+  "q": "A deficiency in certain amino acids may leave someone unable to relax.",
   "correct": true,
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
-  "explain": "صح — نقص أحماض أمينية معينة ممكن يخلي الشخص مش قادر يسترخي.",
-  "src": "Transferred from the memo — Topic 9 question page (Q24)"
+  "hint": "Compare the statement with the definition. Check the subject and any words that make it absolute. Memo p.63 | PDF p.64",
+  "explain": "A deficiency in certain amino acids may leave someone feeling depressed, apathetic, unmotivated and unable to relax. (Memo p.63 | PDF p.64)",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-TF-Q25",
   "level": "med",
   "type": "tf",
-  "q": "Neurotransmitters are trying to maintain balance between ID and super ego by fulfilling its intermediary task. a) True b) False",
+  "q": "Neurotransmitters are trying to maintain balance between ID and super ego by fulfilling its intermediary task.",
   "correct": false,
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "hint": "Compare the statement with the definition. Check the subject and any words that make it absolute. Memo pp.63-66 | Topic 9",
   "explain": "غلط — دي وظيفة الـEgo، مش النواقل العصبية.",
-  "src": "Transferred from the memo — Topic 9 question page (Q25)"
+  "src": "Memo pp.63-66 | Topic 9"
  },
  {
   "id": "T9-TF-Q26",
   "level": "easy",
   "type": "tf",
-  "q": "Hypoglycemia is listed among the imbalances associated with Schizophrenia in the book's figure. a) True b) False",
+  "q": "Hypoglycemia is listed among the imbalances associated with Schizophrenia in the book's figure.",
   "correct": true,
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "hint": "Compare the statement with the definition. Check the subject and any words that make it absolute. Memo pp.63-66 | Topic 9",
   "explain": "صح — نقص سكر الدم (Hypoglycemia) من الاختلالات العشرة.",
-  "src": "Transferred from the memo — Topic 9 question page (Q26)"
+  "src": "Memo pp.63-66 | Topic 9"
  },
  {
   "id": "L-T9-WRITTEN-Q28",
@@ -1026,9 +1033,9 @@ const QUESTIONS = [
   "type": "written",
   "q": "What are essential amino acids?",
   "model": "Essential amino acids are amino acids that cannot be made in the body and need to be derived from protein in the diet.",
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "hint": "Start with the main headings, then recall one example for each. Memo p.63 | PDF p.64",
   "explain": "Essential amino acids are amino acids that cannot be made in the body and need to be derived from protein in the diet.",
-  "src": "Transferred from the memo — Topic 9 question page (Q28)"
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "L-T9-WRITTEN-Q30",
@@ -1036,9 +1043,9 @@ const QUESTIONS = [
   "type": "written",
   "q": "List the four feelings that may result from a deficiency in certain amino acids.",
   "model": "Depressed — apathetic — unmotivated — unable to relax.",
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "hint": "Start with the main headings, then recall one example for each. Memo p.63 | PDF p.64",
   "explain": "Depressed — apathetic — unmotivated — unable to relax.",
-  "src": "Transferred from the memo — Topic 9 question page (Q30)"
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "L-T9-WRITTEN-Q31",
@@ -1046,9 +1053,9 @@ const QUESTIONS = [
   "type": "written",
   "q": "List five imbalances from the book's figure that are associated with Schizophrenia.",
   "model": "Any five of: B3 & C Deficiency; Heavy Metal Toxicity; B6 & Zinc Deficiency; EFA Deficiency — Oxidative Stress; ↓ Neurotransmitter — End Result versus Causative Factor; Receptor Imbalance — Neuroleptic Palliation; Digestive Dysfunction — Inadequate Nutrition, Mal-absorption, Food Allergy; Hypoglycemia; Undermethylation — Neurotransmitter Deficiency; Thyroid & Adrenal Dysfunction.",
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "hint": "Start with the main headings, then recall one example for each. Memo pp.63-66 | Topic 9",
   "explain": "Any five of: B3 & C Deficiency; Heavy Metal Toxicity; B6 & Zinc Deficiency; EFA Deficiency — Oxidative Stress; ↓ Neurotransmitter — End Result versus Causative Factor; Receptor Imbalance — Neuroleptic Palliation; Digestive Dysfunction — Inadequate Nutrition, Mal-absorption, Food Allergy; Hypoglycemia; Undermethylation — Neurotransmitter Deficiency; Thyroid & Adrenal Dysfunction.",
-  "src": "Transferred from the memo — Topic 9 question page (Q31)"
+  "src": "Memo pp.63-66 | Topic 9"
  },
  {
   "id": "L-T9-WRITTEN-Q32",
@@ -1056,9 +1063,9 @@ const QUESTIONS = [
   "type": "written",
   "q": "In the book's figure, the drop in neurotransmitters is described as an 'End Result versus Causative Factor'. Explain what this means.",
   "model": "The figure warns that a drop in neurotransmitters may be an end result of the imbalances rather than the causative factor — so the decreased neurotransmitter level is shown as a result, not necessarily the original cause.",
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "hint": "Start with the main headings, then recall one example for each. Memo pp.63-66 | Topic 9",
   "explain": "The figure warns that a drop in neurotransmitters may be an end result of the imbalances rather than the causative factor — so the decreased neurotransmitter level is shown as a result, not necessarily the original cause.",
-  "src": "Transferred from the memo — Topic 9 question page (Q32)"
+  "src": "Memo pp.63-66 | Topic 9"
  },
  {
   "id": "T9-GEN-01",
@@ -1073,8 +1080,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
-  "explain": "النواقل العصبية هي الرسل في المخ.",
-  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+  "explain": "Neurotransmitters (the messengers in the brain) are made from amino acids, some of which can be made in the body and some of which need to be derived from protein in the diet (therefore called essential amino acids). (Memo p.63 | PDF p.64)",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-GEN-02",
@@ -1089,8 +1096,8 @@ const QUESTIONS = [
   ],
   "correct": 1,
   "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
-  "explain": "بعض الأحماض بتتصنع في الجسم، والأساسية لازم تيجي من بروتين الأكل.",
-  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+  "explain": "Neurotransmitters (the messengers in the brain) are made from amino acids, some of which can be made in the body and some of which need to be derived from protein in the diet (therefore called essential amino acids). (Memo p.63 | PDF p.64)",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-GEN-03",
@@ -1105,8 +1112,8 @@ const QUESTIONS = [
   ],
   "correct": 2,
   "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
-  "explain": "اتسمت أساسية لأنها لازم تيجي من بروتين الأكل.",
-  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+  "explain": "Neurotransmitters (the messengers in the brain) are made from amino acids, some of which can be made in the body and some of which need to be derived from protein in the diet (therefore called essential amino acids). (Memo p.63 | PDF p.64)",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-GEN-04",
@@ -1121,8 +1128,8 @@ const QUESTIONS = [
   ],
   "correct": 3,
   "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
-  "explain": "بعض الأحماض الأمينية بتتحول مباشرة لنواقل عصبية.",
-  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+  "explain": "Some amino acids convert directly into neurotransmitters meaning that if the diet does not provide adequate amounts of these amino acids, sufficient neurotransmitters may not be produced, potentially creating problematic communication between neurons. (Memo p.63 | PDF p.64)",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-GEN-05",
@@ -1137,8 +1144,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
-  "explain": "لو الأكل ناقص أحماض أمينية، ممكن ما تتصنعش نواقل كافية.",
-  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+  "explain": "Some amino acids convert directly into neurotransmitters meaning that if the diet does not provide adequate amounts of these amino acids, sufficient neurotransmitters may not be produced, potentially creating problematic communication between neurons. (Memo p.63 | PDF p.64)",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-GEN-06",
@@ -1153,8 +1160,8 @@ const QUESTIONS = [
   ],
   "correct": 1,
   "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
-  "explain": "نقص إنتاج النواقل ممكن يعمل مشاكل في التواصل بين الخلايا العصبية.",
-  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+  "explain": "Some amino acids convert directly into neurotransmitters meaning that if the diet does not provide adequate amounts of these amino acids, sufficient neurotransmitters may not be produced, potentially creating problematic communication between neurons. (Memo p.63 | PDF p.64)",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-GEN-07",
@@ -1169,8 +1176,8 @@ const QUESTIONS = [
   ],
   "correct": 2,
   "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
-  "explain": "النقص ممكن يسبب اكتئاب ولامبالاة وضعف دافع وعدم استرخاء.",
-  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+  "explain": "A deficiency in certain amino acids may leave someone feeling depressed, apathetic, unmotivated and unable to relax. (Memo p.63 | PDF p.64)",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-GEN-08",
@@ -1185,8 +1192,8 @@ const QUESTIONS = [
   ],
   "correct": 3,
   "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
-  "explain": "اللامبالاة واحدة من الأربع مشاعر.",
-  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+  "explain": "A deficiency in certain amino acids may leave someone feeling depressed, apathetic, unmotivated and unable to relax. (Memo p.63 | PDF p.64)",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-GEN-09",
@@ -1201,8 +1208,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
-  "explain": "الشكل عن الاختلالات المرتبطة بالفصام.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "explain": "Nutrient and Physiological Imbalances associated with Schizophrenia (Book p. 49)  •  (Memo p.65 | PDF p.66)",
+  "src": "Memo p.65 | PDF p.66"
  },
  {
   "id": "T9-GEN-10",
@@ -1218,7 +1225,7 @@ const QUESTIONS = [
   "correct": 1,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
   "explain": "عشرة اختلالات.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "src": "Memo pp.63-66 | Topic 9"
  },
  {
   "id": "T9-GEN-11",
@@ -1233,8 +1240,8 @@ const QUESTIONS = [
   ],
   "correct": 2,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
-  "explain": "تسمم المعادن الثقيلة من العشرة.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "explain": "Heavy Metal Toxicity (Memo p.63 | PDF p.64)",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-GEN-12",
@@ -1249,8 +1256,8 @@ const QUESTIONS = [
   ],
   "correct": 3,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
-  "explain": "نقص سكر الدم من العشرة.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "explain": "Hypoglycemia (Memo p.64 | PDF p.65)",
+  "src": "Memo p.64 | PDF p.65"
  },
  {
   "id": "T9-GEN-13",
@@ -1266,7 +1273,7 @@ const QUESTIONS = [
   "correct": 0,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
   "explain": "نقص فيتامين K مش في القائمة؛ الباقي موجود.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "src": "Memo pp.63-66 | Topic 9"
  },
  {
   "id": "T9-GEN-14",
@@ -1281,8 +1288,8 @@ const QUESTIONS = [
   ],
   "correct": 1,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
-  "explain": "نقص الأحماض الدهنية الأساسية مرتبط بالإجهاد التأكسدي.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "explain": "EFA Deficiency — Oxidative Stress (Memo p.64 | PDF p.65)",
+  "src": "Memo p.64 | PDF p.65"
  },
  {
   "id": "T9-GEN-15",
@@ -1297,8 +1304,8 @@ const QUESTIONS = [
   ],
   "correct": 2,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
-  "explain": "اختلال المستقبلات مرتبط بالتسكين بالنيورولبتك.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "explain": "Receptor Imbalance — Neuroleptic Palliation (Memo p.64 | PDF p.65)",
+  "src": "Memo p.64 | PDF p.65"
  },
  {
   "id": "T9-GEN-16",
@@ -1313,8 +1320,8 @@ const QUESTIONS = [
   ],
   "correct": 3,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
-  "explain": "اختلال الهضم: تغذية غير كافية وسوء امتصاص وحساسية أكل.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "explain": "Digestive Dysfunction — Inadequate Nutrition, Mal-absorption, Food Allergy (Memo p.64 | PDF p.65)",
+  "src": "Memo p.64 | PDF p.65"
  },
  {
   "id": "T9-GEN-17",
@@ -1329,8 +1336,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
-  "explain": "نقص الميثيل مرتبط بنقص النواقل العصبية.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "explain": "Undermethylation — Neurotransmitter Deficiency (Memo p.64 | PDF p.65)",
+  "src": "Memo p.64 | PDF p.65"
  },
  {
   "id": "T9-GEN-18",
@@ -1345,8 +1352,8 @@ const QUESTIONS = [
   ],
   "correct": 1,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
-  "explain": "الغدة الدرقية والكظرية.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "explain": "Thyroid &amp; Adrenal Dysfunction (Memo p.64 | PDF p.65)",
+  "src": "Memo p.64 | PDF p.65"
  },
  {
   "id": "T9-GEN-19",
@@ -1361,8 +1368,8 @@ const QUESTIONS = [
   ],
   "correct": 2,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
-  "explain": "B3 وC فيتامينين.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "explain": "B3 &amp; C Deficiency (Memo p.63 | PDF p.64)",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-GEN-20",
@@ -1377,8 +1384,8 @@ const QUESTIONS = [
   ],
   "correct": 3,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
-  "explain": "B6 فيتامين والزنك معدن.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "explain": "B6 &amp; Zinc Deficiency (Memo p.64 | PDF p.65)",
+  "src": "Memo p.64 | PDF p.65"
  },
  {
   "id": "T9-GEN-21",
@@ -1393,8 +1400,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
-  "explain": "انخفاض النواقل موصوف كنتيجة نهائية مقابل عامل مسبب.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "explain": "↓ Neurotransmitter — End Result versus Causative Factor (Memo p.64 | PDF p.65)",
+  "src": "Memo p.64 | PDF p.65"
  },
  {
   "id": "T9-GEN-22",
@@ -1409,8 +1416,8 @@ const QUESTIONS = [
   ],
   "correct": 1,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
-  "explain": "الشكل بيحذر إن الانخفاض ممكن يكون نتيجة نهائية مش السبب.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "explain": "Schizophrenia. Each imbalance points toward Schizophrenia — and the figure itself warns that a drop in neurotransmitters may be an end result rather than the causative factor. (Memo p.63 | PDF p.64)",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-GEN-23",
@@ -1425,8 +1432,8 @@ const QUESTIONS = [
   ],
   "correct": 2,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
-  "explain": "حساسية الأكل ضمن اختلال الهضم.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "explain": "Digestive Dysfunction — Inadequate Nutrition, Mal-absorption, Food Allergy (Memo p.64 | PDF p.65)",
+  "src": "Memo p.64 | PDF p.65"
  },
  {
   "id": "T9-GEN-24",
@@ -1441,8 +1448,8 @@ const QUESTIONS = [
   ],
   "correct": 3,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
-  "explain": "سوء الامتصاص ضمن اختلال الهضم.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "explain": "Digestive Dysfunction — Inadequate Nutrition, Mal-absorption, Food Allergy (Memo p.64 | PDF p.65)",
+  "src": "Memo p.64 | PDF p.65"
  },
  {
   "id": "T9-GEN-25",
@@ -1457,8 +1464,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
-  "explain": "ارتفاع ضغط الدم مش في القائمة؛ الصح مجموعة من العشرة.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "explain": "Heavy Metal Toxicity (Memo p.63 | PDF p.64)",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-GEN-26",
@@ -1474,7 +1481,7 @@ const QUESTIONS = [
   "correct": 1,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
   "explain": "النوم الزايد مش في القائمة؛ الصح مجموعة من العشرة.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "src": "Memo pp.63-66 | Topic 9"
  },
  {
   "id": "T9-GEN-27",
@@ -1490,7 +1497,7 @@ const QUESTIONS = [
   "correct": 2,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
   "explain": "السهم النازل يعني انخفاض.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "src": "Memo pp.63-66 | Topic 9"
  },
  {
   "id": "T9-GEN-28",
@@ -1506,7 +1513,7 @@ const QUESTIONS = [
   "correct": 3,
   "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
   "explain": "دي وظيفة الـEgo، وده فخ متكرر.",
-  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+  "src": "Memo pp.63-66 | Topic 9"
  },
  {
   "id": "T9-GEN-29",
@@ -1521,8 +1528,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
-  "explain": "النواقل بتتصنع من الأحماض الأمينية.",
-  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+  "explain": "Neurotransmitters (the messengers in the brain) are made from amino acids, some of which can be made in the body and some of which need to be derived from protein in the diet (therefore called essential amino acids). (Memo p.63 | PDF p.64)",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-GEN-30",
@@ -1537,8 +1544,8 @@ const QUESTIONS = [
   ],
   "correct": 1,
   "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
-  "explain": "من بروتين الأكل.",
-  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+  "explain": "Neurotransmitters (the messengers in the brain) are made from amino acids, some of which can be made in the body and some of which need to be derived from protein in the diet (therefore called essential amino acids). (Memo p.63 | PDF p.64)",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-GEN-31",
@@ -1554,7 +1561,7 @@ const QUESTIONS = [
   "correct": 2,
   "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
   "explain": "النشوة مش من الأربع مشاعر.",
-  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+  "src": "Memo pp.63-66 | Topic 9"
  },
  {
   "id": "T9-GEN-32",
@@ -1569,8 +1576,8 @@ const QUESTIONS = [
   ],
   "correct": 3,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
-  "explain": "كل اختلال بيشير للفصام في الشكل.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "explain": "Schizophrenia. Each imbalance points toward Schizophrenia — and the figure itself warns that a drop in neurotransmitters may be an end result rather than the causative factor. (Memo p.63 | PDF p.64)",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-GEN-33",
@@ -1585,8 +1592,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
-  "explain": "تسمم المعادن الثقيلة.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "explain": "Heavy Metal Toxicity (Memo p.63 | PDF p.64)",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-GEN-34",
@@ -1601,8 +1608,8 @@ const QUESTIONS = [
   ],
   "correct": 1,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
-  "explain": "اختلال الغدة الدرقية والكظرية.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "explain": "Thyroid &amp; Adrenal Dysfunction (Memo p.64 | PDF p.65)",
+  "src": "Memo p.64 | PDF p.65"
  },
  {
   "id": "T9-GEN-35",
@@ -1611,8 +1618,8 @@ const QUESTIONS = [
   "q": "Neurotransmitters are the messengers in the brain.",
   "correct": true,
   "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
-  "explain": "صح — ده تعريفهم في المذكرة.",
-  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+  "explain": "Neurotransmitters (the messengers in the brain) are made from amino acids, some of which can be made in the body and some of which need to be derived from protein in the diet (therefore called essential amino acids). (Memo p.63 | PDF p.64)",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-GEN-36",
@@ -1622,7 +1629,7 @@ const QUESTIONS = [
   "correct": false,
   "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
   "explain": "غلط — الأساسية لازم تيجي من بروتين الأكل.",
-  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+  "src": "Memo pp.63-66 | Topic 9"
  },
  {
   "id": "T9-GEN-37",
@@ -1631,8 +1638,8 @@ const QUESTIONS = [
   "q": "Essential amino acids need to be derived from protein in the diet.",
   "correct": true,
   "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
-  "explain": "صح — ده سبب تسميتها أساسية.",
-  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+  "explain": "Neurotransmitters (the messengers in the brain) are made from amino acids, some of which can be made in the body and some of which need to be derived from protein in the diet (therefore called essential amino acids). (Memo p.63 | PDF p.64)",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-GEN-38",
@@ -1642,7 +1649,7 @@ const QUESTIONS = [
   "correct": false,
   "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
   "explain": "غلط — ممكن ما تتصنعش نواقل كافية.",
-  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+  "src": "Memo pp.63-66 | Topic 9"
  },
  {
   "id": "T9-GEN-39",
@@ -1652,7 +1659,7 @@ const QUESTIONS = [
   "correct": true,
   "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
   "explain": "صح — التواصل بين الخلايا ممكن يتأثر.",
-  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+  "src": "Memo pp.63-66 | Topic 9"
  },
  {
   "id": "T9-GEN-40",
@@ -1661,8 +1668,8 @@ const QUESTIONS = [
   "q": "A deficiency in certain amino acids may leave someone unable to relax.",
   "correct": true,
   "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
-  "explain": "صح — عدم القدرة على الاسترخاء من الأربع مشاعر.",
-  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+  "explain": "A deficiency in certain amino acids may leave someone feeling depressed, apathetic, unmotivated and unable to relax. (Memo p.63 | PDF p.64)",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-GEN-41",
@@ -1672,7 +1679,7 @@ const QUESTIONS = [
   "correct": false,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
   "explain": "غلط — عشرة اختلالات.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "src": "Memo pp.63-66 | Topic 9"
  },
  {
   "id": "T9-GEN-42",
@@ -1682,7 +1689,7 @@ const QUESTIONS = [
   "correct": true,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
   "explain": "صح — نقص سكر الدم من العشرة.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "src": "Memo pp.63-66 | Topic 9"
  },
  {
   "id": "T9-GEN-43",
@@ -1692,7 +1699,7 @@ const QUESTIONS = [
   "correct": true,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
   "explain": "صح — الربط مذكور في الشكل.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "src": "Memo pp.63-66 | Topic 9"
  },
  {
   "id": "T9-GEN-44",
@@ -1702,7 +1709,7 @@ const QUESTIONS = [
   "correct": false,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
   "explain": "غلط — مرتبط بالتسكين بالنيورولبتك؛ حساسية الأكل مع اختلال الهضم.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "src": "Memo pp.63-66 | Topic 9"
  },
  {
   "id": "T9-GEN-45",
@@ -1712,7 +1719,7 @@ const QUESTIONS = [
   "correct": false,
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
   "explain": "غلط — الشكل بيقول ممكن يكون نتيجة نهائية مش السبب.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "src": "Memo pp.63-66 | Topic 9"
  },
  {
   "id": "T9-GEN-46",
@@ -1722,7 +1729,7 @@ const QUESTIONS = [
   "correct": false,
   "hint": "Hint: review 1. Introduction (Neurotransmitters: The Messengers in the Brain) in the memo — the answer is stated there.",
   "explain": "غلط — دي وظيفة الـEgo.",
-  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+  "src": "Memo pp.63-66 | Topic 9"
  },
  {
   "id": "L-T9-GEN-47",
@@ -1732,7 +1739,7 @@ const QUESTIONS = [
   "model": "B3 & C Deficiency — Heavy Metal Toxicity — B6 & Zinc Deficiency — EFA Deficiency (Oxidative Stress) — ↓ Neurotransmitter (End Result versus Causative Factor) — Receptor Imbalance (Neuroleptic Palliation) — Digestive Dysfunction (Inadequate Nutrition, Mal-absorption, Food Allergy) — Hypoglycemia — Undermethylation (Neurotransmitter Deficiency) — Thyroid & Adrenal Dysfunction.",
   "hint": "Hint: review 2. Nutrient and Physiological Imbalances Associated with Schizophrenia in the memo — the answer is stated there.",
   "explain": "B3 & C Deficiency — Heavy Metal Toxicity — B6 & Zinc Deficiency — EFA Deficiency (Oxidative Stress) — ↓ Neurotransmitter (End Result versus Causative Factor) — Receptor Imbalance (Neuroleptic Palliation) — Digestive Dysfunction (Inadequate Nutrition, Mal-absorption, Food Allergy) — Hypoglycemia — Undermethylation (Neurotransmitter Deficiency) — Thyroid & Adrenal Dysfunction.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "src": "Memo pp.63-66 | Topic 9"
  }
 ];
 const AM_MCQ = [];
@@ -1740,152 +1747,152 @@ const AM_QA = [
  {
   "id": "T9-CARD-01",
   "q": "What are neurotransmitters?",
-  "a": "The messengers in the brain, made from amino acids. — الرسل في المخ، وبتتصنع من الأحماض الأمينية.",
-  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+  "a": "The messengers in the brain, made from amino acids.\nالرسل في المخ، وبتتصنع من الأحماض الأمينية.",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-CARD-02",
   "q": "What are essential amino acids?",
-  "a": "Amino acids that need to be derived from protein in the diet. — لازم تيجي من بروتين الأكل.",
-  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+  "a": "Amino acids that need to be derived from protein in the diet.\nلازم تيجي من بروتين الأكل.",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-CARD-03",
   "q": "What happens if the diet lacks amino acids?",
-  "a": "Sufficient neurotransmitters may not be produced, potentially creating problematic communication between neurons. — ممكن ما تتصنعش نواقل كافية.",
-  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+  "a": "Sufficient neurotransmitters may not be produced, potentially creating problematic communication between neurons.\nممكن ما تتصنعش نواقل كافية.",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-CARD-04",
   "q": "Four feelings from amino acid deficiency?",
-  "a": "Depressed, apathetic, unmotivated and unable to relax. — اكتئاب، لامبالاة، ضعف دافع، عدم استرخاء.",
-  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+  "a": "Depressed, apathetic, unmotivated and unable to relax.\nاكتئاب، لامبالاة، ضعف دافع، عدم استرخاء.",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-CARD-05",
   "q": "⚠ Trap: Who balances ID and super ego?",
-  "a": "The Ego — not the neurotransmitters. Neurotransmitters are chemical messengers in the brain, a completely different role. — الـEgo مش النواقل.",
-  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+  "a": "The Ego — not the neurotransmitters. Neurotransmitters are chemical messengers in the brain, a completely different role.\nالـEgo مش النواقل.",
+  "src": "Memo pp.63-66 | Topic 9"
  },
  {
   "id": "T9-CARD-06",
   "q": "How many imbalances are in the book's figure?",
-  "a": "Ten nutrient and physiological imbalances associated with Schizophrenia. — عشرة اختلالات مرتبطة بالفصام.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "a": "Ten nutrient and physiological imbalances associated with Schizophrenia.\nعشرة اختلالات مرتبطة بالفصام.",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-CARD-07",
   "q": "Imbalance 1: B3 & C…?",
-  "a": "B3 & C Deficiency. — نقص فيتامين B3 وC.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "a": "B3 & C Deficiency.\nنقص فيتامين B3 وC.",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-CARD-08",
   "q": "Imbalance 2: Heavy Metal…?",
-  "a": "Heavy Metal Toxicity. — تسمم المعادن الثقيلة.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "a": "Heavy Metal Toxicity.\nتسمم المعادن الثقيلة.",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-CARD-09",
   "q": "Imbalance 3: B6 & Zinc…?",
-  "a": "B6 & Zinc Deficiency (a vitamin with a mineral). — نقص B6 والزنك.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "a": "B6 & Zinc Deficiency (a vitamin with a mineral).\nنقص B6 والزنك.",
+  "src": "Memo p.64 | PDF p.65"
  },
  {
   "id": "T9-CARD-10",
   "q": "Imbalance 4: EFA Deficiency is linked to…?",
-  "a": "Oxidative Stress. — الإجهاد التأكسدي.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "a": "Oxidative Stress.\nالإجهاد التأكسدي.",
+  "src": "Memo p.64 | PDF p.65"
  },
  {
   "id": "T9-CARD-11",
   "q": "Imbalance 5: ↓ Neurotransmitter means…?",
-  "a": "End Result versus Causative Factor — the drop may be an end result rather than the causative factor. — نتيجة نهائية مش بالضرورة السبب.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "a": "End Result versus Causative Factor — the drop may be an end result rather than the causative factor.\nنتيجة نهائية مش بالضرورة السبب.",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-CARD-12",
   "q": "Imbalance 6: Receptor Imbalance is linked to…?",
-  "a": "Neuroleptic Palliation. — التسكين/التخفيف بالنيورولبتك.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "a": "Neuroleptic Palliation.\nالتسكين/التخفيف بالنيورولبتك.",
+  "src": "Memo p.64 | PDF p.65"
  },
  {
   "id": "T9-CARD-13",
   "q": "Imbalance 7: Digestive Dysfunction involves…?",
-  "a": "Inadequate Nutrition, Mal-absorption, Food Allergy. — تغذية غير كافية وسوء امتصاص وحساسية أكل.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "a": "Inadequate Nutrition, Mal-absorption, Food Allergy.\nتغذية غير كافية وسوء امتصاص وحساسية أكل.",
+  "src": "Memo p.64 | PDF p.65"
  },
  {
   "id": "T9-CARD-14",
   "q": "Imbalance 8: Hypo…?",
-  "a": "Hypoglycemia. — نقص سكر الدم.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "a": "Hypoglycemia.\nنقص سكر الدم.",
+  "src": "Memo p.64 | PDF p.65"
  },
  {
   "id": "T9-CARD-15",
   "q": "Imbalance 9: Undermethylation is linked to…?",
-  "a": "Neurotransmitter Deficiency. — نقص النواقل العصبية.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "a": "Neurotransmitter Deficiency.\nنقص النواقل العصبية.",
+  "src": "Memo p.64 | PDF p.65"
  },
  {
   "id": "T9-CARD-16",
   "q": "Imbalance 10: Thyroid & Adrenal…?",
-  "a": "Thyroid & Adrenal Dysfunction. — اختلال الغدة الدرقية والكظرية.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "a": "Thyroid & Adrenal Dysfunction.\nاختلال الغدة الدرقية والكظرية.",
+  "src": "Memo p.64 | PDF p.65"
  },
  {
   "id": "T9-CARD-17",
   "q": "Which deficiency pairs two vitamins?",
-  "a": "B3 & C Deficiency. — B3 وC.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "a": "B3 & C Deficiency. — B3\nوC.",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-CARD-18",
   "q": "Which deficiency pairs a vitamin with a mineral?",
-  "a": "B6 & Zinc Deficiency. — B6 مع الزنك.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "a": "B6 & Zinc Deficiency. — B6\nمع الزنك.",
+  "src": "Memo p.64 | PDF p.65"
  },
  {
   "id": "T9-CARD-19",
   "q": "What does the symbol ↓ mean in the figure?",
-  "a": "Decrease (a drop in neurotransmitters). — انخفاض.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "a": "Decrease (a drop in neurotransmitters).\nانخفاض.",
+  "src": "Memo pp.63-66 | Topic 9"
  },
  {
   "id": "T9-CARD-20",
   "q": "Some amino acids convert directly into…?",
-  "a": "Neurotransmitters. — نواقل عصبية مباشرة.",
-  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+  "a": "Neurotransmitters.\nنواقل عصبية مباشرة.",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-CARD-21",
   "q": "Where do essential amino acids come from?",
-  "a": "Protein in the diet. — من بروتين الأكل.",
-  "src": "p.79 — 1. Introduction (Neurotransmitters: The Messengers in the Brain)"
+  "a": "Protein in the diet.\nمن بروتين الأكل.",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-CARD-22",
   "q": "⚠ Trap: Is ↓ neurotransmitter the cause?",
-  "a": "The figure warns it may be an end result rather than the causative factor. — ممكن يكون نتيجة مش سبب.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "a": "The figure warns it may be an end result rather than the causative factor.\nممكن يكون نتيجة مش سبب.",
+  "src": "Memo p.63 | PDF p.64"
  },
  {
   "id": "T9-CARD-23",
   "q": "Title of the book's figure?",
-  "a": "Nutrient and Physiological Imbalances associated with Schizophrenia. — اختلالات التغذية والفسيولوجيا المرتبطة بالفصام.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "a": "Nutrient and Physiological Imbalances associated with Schizophrenia.\nاختلالات التغذية والفسيولوجيا المرتبطة بالفصام.",
+  "src": "Memo p.65 | PDF p.66"
  },
  {
   "id": "T9-CARD-24",
   "q": "Which imbalance involves food allergy?",
-  "a": "Digestive Dysfunction. — اختلال الهضم.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "a": "Digestive Dysfunction.\nاختلال الهضم.",
+  "src": "Memo p.64 | PDF p.65"
  },
  {
   "id": "T9-CARD-25",
   "q": "Which imbalance involves oxidative stress?",
-  "a": "EFA Deficiency. — نقص الأحماض الدهنية الأساسية.",
-  "src": "p.79-80 — 2. Nutrient and Physiological Imbalances Associated with Schizophrenia"
+  "a": "EFA Deficiency.\nنقص الأحماض الدهنية الأساسية.",
+  "src": "Memo p.64 | PDF p.65"
  }
 ];
 
@@ -1960,7 +1967,7 @@ const ROUNDS_DATA = {"module":1,"groups":[]};
 const FC_SECTIONS = [
   {name:"Define / Short notes", cards: QUESTIONS.filter(q=>q.type==="written" && q.id[0]==="D").map(q=>({id:q.id, q:q.q, qHtml:esc(q.q), aHtml:'<div class="ans-box"><div class="ans-label">✅ الإجابة النموذجية</div><p style="white-space:pre-line;">'+esc(q.model)+'</p></div>', sec:"Define / Short notes", src:q.src, special:false}))},
   {name:"List / Enumerate", cards: QUESTIONS.filter(q=>q.type==="written" && q.id[0]==="L").map(q=>({id:q.id, q:q.q, qHtml:esc(q.q), aHtml:'<div class="ans-box"><div class="ans-label">✅ الإجابة النموذجية</div><p style="white-space:pre-line;">'+esc(q.model)+'</p></div>', sec:"List / Enumerate", src:q.src, special:false}))},
-  {name:"Flashcards", cards: AM_QA.map(item=>({id:item.id, q:item.q, qHtml:esc(item.q), aHtml:'<div class="ans-box"><div class="ans-label">✅ الإجابة</div><p style="white-space:pre-line;">'+esc(item.a)+'</p></div>', sec:"Flashcards", src:item.src, special:true}))},
+  {name:"Flashcards", cards: AM_QA.map(item=>({id:item.id, q:item.q, qHtml:esc(item.q), aHtml:'<div class="ans-box"><div class="ans-label">✅ الإجابة</div><p style="white-space:pre-line;">'+esc(item.a)+'</p>'+(item.badge?'<div dir=rtl style="color:#76213b;background:#faf1de;padding:8px;font-size:13px">'+esc(item.badge)+'</div>':'')+'</div>', sec:"Flashcards", src:item.src, special:true}))},
 ];;
 const allFcCards = [];
 FC_SECTIONS.forEach((sec, si) => sec.cards.forEach(c => allFcCards.push({...c, secIdx: si})));
@@ -2196,10 +2203,16 @@ function renderFcCard(){
   fcFlipped = false;
   $('flashcard').classList.remove('flipped');
   $('mark-row').classList.add('hidden');
-  $('fc-qnum').textContent = c.id.toUpperCase();
+  $('fc-qnum').textContent = 'الباب 9   •   ' + (fcIdx+1) + ' من ' + fcQueue.length;
   $('fc-qtitle').innerHTML = c.qHtml;
   $('fc-src').innerHTML = srcTag(c.src, c.special);
   $('fc-answer').innerHTML = c.aHtml;
+ const studyAnswer = $('fc-answer').querySelector('p');
+ if(c.special && studyAnswer && studyAnswer.textContent.includes('\n')){
+ const [english,...rest] = studyAnswer.textContent.split('\n');
+ studyAnswer.textContent=english;studyAnswer.dir='ltr';
+ const extra=document.createElement('p');extra.dir='rtl';extra.textContent=rest.join(' ');studyAnswer.after(extra);
+ }
   $('card-sec').textContent = c.sec;
   $('card-ext').classList.add('hidden');
   $('card-review').classList.toggle('hidden', !reviewIds.has(c.id));
